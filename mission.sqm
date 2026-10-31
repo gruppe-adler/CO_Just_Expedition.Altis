@@ -5,10 +5,10 @@ class EditorData
 	angleGridStep=1.5707964;
 	scaleGridStep=1;
 	autoGroupingDist=10;
-	toggles=513;
+	toggles=522;
 	class ItemIDProvider
 	{
-		nextID=1639;
+		nextID=1680;
 	};
 	class MarkerIDProvider
 	{
@@ -16,14 +16,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=1370;
+		nextID=1489;
 	};
 	class Camera
 	{
-		pos[]={27349.857,23.002499,23295.096};
-		dir[]={0.69473815,-0.43285656,0.57454818};
-		up[]={0.33360893,0.90142167,0.27589405};
-		aside[]={0.6373378,5.2843825e-07,-0.77066165};
+		pos[]={27539.301,78.78273,24438.775};
+		dir[]={-0.73289013,-0.65724492,0.17580336};
+		up[]={-0.63911593,0.75367516,0.15330924};
+		aside[]={0.23326057,-4.6908099e-08,0.97241646};
 	};
 };
 binarizationWanted=0;
@@ -88,6 +88,7 @@ addons[]=
 	"ace_dragging",
 	"A3_Modules_F_Multiplayer",
 	"A3_Props_F_Destroyer_Military_BriefingRoomScreen",
+	"A3_Props_F_Enoch_Military_Decontamination",
 	"CUP_CAMisc",
 	"EF_LPD_C",
 	"A3_Static_F_Jets_SAM_System_01",
@@ -98,11 +99,12 @@ addons[]=
 	"A3_Modules_F_Effects",
 	"A3_Modules_F_Curator_CAS",
 	"A3_Modules_F_Curator_Ordnance",
+	"A3_Boat_F_Jets_Carrier_01",
+	"EF_QAV80_C",
+	"A3_Air_F_Jets_UAV_05",
 	"A3_Structures_F_Mil_Helipads",
 	"A3_Structures_F_Heli_Items_Airport",
 	"A3_Air_F_Exp_UAV_03",
-	"A3_Boat_F_Jets_Carrier_01",
-	"A3_Air_F_Jets_UAV_05",
 	"A3_Static_F_Destroyer_Ship_MRLS_01",
 	"A3_Boat_F_Destroyer_Destroyer_01",
 	"A3_Static_F_Destroyer_Ship_Gun_01",
@@ -134,7 +136,6 @@ addons[]=
 	"A3_Structures_F_Civ_Market",
 	"A3_Structures_F_Civ_Accessories",
 	"A3_Structures_F_Ind_Transmitter_Tower",
-	"A3_Props_F_Enoch_Military_Decontamination",
 	"A3_Boat_F_Beta_SDV_01",
 	"A3_Characters_F_Orange",
 	"A3_Structures_F_Dominants_Lighthouse",
@@ -163,8 +164,8 @@ addons[]=
 	"CUP_CABuildings_Misc",
 	"ace_compat_cup_terrains",
 	"ace_sitting",
-	"EF_QAV80_C",
-	"A3_Drones_F_Air_F_Gamma_UAV_02"
+	"A3_Drones_F_Air_F_Gamma_UAV_02",
+	"A3_Modules_F_ObjectModifiers"
 };
 class AddonsMetaData
 {
@@ -528,274 +529,274 @@ class AddonsMetaData
 		};
 		class Item52
 		{
-			className="A3_Structures_F_Heli";
-			name="Arma 3 Helicopters - Buildings and Structures";
-			author="Bohemia Interactive";
-			url="https://www.arma3.com";
-		};
-		class Item53
-		{
-			className="A3_Air_F_Exp";
-			name="Arma 3 Apex - Aircraft";
-			author="Bohemia Interactive";
-			url="https://www.arma3.com";
-		};
-		class Item54
-		{
 			className="A3_Boat_F_Jets";
 			name="Arma 3 Jets - Boats and Submersibles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item55
+		class Item53
+		{
+			className="EF_QAV80_C";
+			name="Expeditionary Forces - QAV-80 (Encoding)";
+			author="Tiny Gecko Studios";
+			url="https://www.arma3.com";
+		};
+		class Item54
 		{
 			className="A3_Air_F_Jets";
 			name="Arma 3 Jets - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
+		class Item55
+		{
+			className="A3_Structures_F_Heli";
+			name="Arma 3 Helicopters - Buildings and Structures";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
 		class Item56
+		{
+			className="A3_Air_F_Exp";
+			name="Arma 3 Apex - Aircraft";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item57
 		{
 			className="A3_Boat_F_Destroyer";
 			name="Arma 3 Jets - Boats and Submersibles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item57
+		class Item58
 		{
 			className="A3_Soft_F_EPC";
 			name="Arma 3 Win Episode - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item58
+		class Item59
 		{
 			className="Blastcore_MainCore";
 			name="Blastcore_MainCore";
 		};
-		class Item59
+		class Item60
 		{
 			className="ace_nouniformrestrictions";
 			name="ACE3 - No Uniform Restrictions";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item60
+		class Item61
 		{
 			className="EF_UH80";
 			name="Expeditionary Forces - UH80";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item61
+		class Item62
 		{
 			className="A3_Modules_F_EPB";
 			name="Arma 3 Adapt Episode - Scripted Modules";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item62
+		class Item63
 		{
 			className="A3_Ui_F_Orange";
 			name="Arma 3 Orange - User Interface";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item63
+		class Item64
 		{
 			className="crowsEW_editormodules";
 			name="Crow's EW - Editor Modules";
 			author="Crowdedlight";
 		};
-		class Item64
+		class Item65
 		{
 			className="ace_logistics_wirecutter";
 			name="ACE3 - Logistics Wire Cutter";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item65
+		class Item66
 		{
 			className="A3_Static_F_Sams";
 			name="Arma 3 Sams - Turrets";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item66
+		class Item67
 		{
 			className="EF_AAF";
 			name="Expeditionary Forces - Altis Armed Forces";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item67
+		class Item68
 		{
 			className="EF_Gyra_C";
 			name="Expeditionary Forces - Gyra (Encoding)";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item68
+		class Item69
 		{
 			className="A3_Structures_F_EPA";
 			name="Arma 3 Survive Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item69
+		class Item70
 		{
 			className="A3_Signs_F";
 			name="Arma 3 - Signs";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item70
+		class Item71
 		{
 			className="A3_Structures_F_EPC";
 			name="Arma 3 Win Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item71
+		class Item72
 		{
 			className="A3_Structures_F_Ind";
 			name="Arma 3 - Industrial Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item72
+		class Item73
 		{
 			className="A3_Boat_F_Beta";
 			name="Arma 3 Beta - Boats and Submersibles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item73
+		class Item74
 		{
 			className="A3_Characters_F_Orange";
 			name="Arma 3 Orange - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item74
+		class Item75
 		{
 			className="A3_Air_F_Heli";
 			name="Arma 3 Helicopters - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item75
+		class Item76
 		{
 			className="Vehicles_F_lxWS";
 			name="Arma 3 Creator DLC: Western Sahara - Vehicles";
 			author="Rotators Collective";
 			url="https://sahara.rotators.net/";
 		};
-		class Item76
+		class Item77
 		{
 			className="ace_compat_ws";
 			name="ACE3 - Western Sahara Compatibility";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item77
+		class Item78
 		{
 			className="mts_nature";
 			name="mts - Nature";
 			author="Timi007";
 			url="https://github.com/Metis-Team/mts_nature";
 		};
-		class Item78
+		class Item79
 		{
 			className="CUP_Editor_Rocks_Config";
 			name="CUP_Editor_Rocks_Config";
 		};
-		class Item79
+		class Item80
 		{
 			className="Characters_f_lxWS";
 			name="Arma 3 Creator DLC: Western Sahara - Characters and Clothing";
 			author="Rotators Collective";
 			url="https://sahara.rotators.net/";
 		};
-		class Item80
+		class Item81
 		{
 			className="A3_Soft_F";
 			name="Arma 3 Alpha - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item81
+		class Item82
 		{
 			className="A3_Structures_F_Exp";
 			name="Arma 3 Apex - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item82
+		class Item83
 		{
 			className="Jbad_misc_interior_Firestation";
 			name="Jbad_misc_interior_Firestation";
 		};
-		class Item83
+		class Item84
 		{
 			className="A3_Props_F_Orange";
 			name="Arma 3 Orange - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item84
+		class Item85
 		{
 			className="A3_Structures_F_Bootcamp";
 			name="Arma 3 Bootcamp Update - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item85
+		class Item86
 		{
 			className="ace_field_rations";
 			name="ACE3 - Field Rations";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item86
+		class Item87
 		{
 			className="A3_Structures_F_Exp_Civilian";
 			name="Arma 3 Apex - Civilian Buildings";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item87
+		class Item88
 		{
 			className="A3_Structures_F_Exp_Infrastructure";
 			name="Arma 3 Apex - Infrastructure Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item88
+		class Item89
 		{
 			className="CUP_CABuildings_Misc";
 			name="CUP_CABuildings_Misc";
 		};
-		class Item89
+		class Item90
 		{
 			className="ace_compat_cup_terrains";
 			name="ACE3 - CUP Terrains Compatibility";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item90
+		class Item91
 		{
 			className="ace_sitting";
 			name="ACE3 - Sitting";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
-		};
-		class Item91
-		{
-			className="EF_QAV80_C";
-			name="Expeditionary Forces - QAV-80 (Encoding)";
-			author="Tiny Gecko Studios";
-			url="https://www.arma3.com";
 		};
 	};
 };
@@ -816,6 +817,9 @@ randomSeed=8270929;
 class ScenarioData
 {
 	author="Bernhard for Gruppe Adler";
+	respawnDialog=0;
+	respawn=3;
+	respawnDelay=5;
 };
 class CustomAttributes
 {
@@ -851,6 +855,35 @@ class CustomAttributes
 		nAttributes=2;
 	};
 	class Category1
+	{
+		name="Multiplayer";
+		class Attribute0
+		{
+			property="RespawnTemplates";
+			expression="true";
+			class Value
+			{
+				class data
+				{
+					singleType="ARRAY";
+					class value
+					{
+						items=1;
+						class Item0
+						{
+							class data
+							{
+								singleType="STRING";
+								value="MenuPosition";
+							};
+						};
+					};
+				};
+			};
+		};
+		nAttributes=1;
+	};
+	class Category2
 	{
 		name="Scenario";
 		class Attribute0
@@ -898,7 +931,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=144;
+		items=139;
 		class Item0
 		{
 			dataType="Logic";
@@ -4532,7 +4565,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={30589.98,1.5168314,30404.816};
-								angles[]={0,2.3315604,-0};
+								angles[]={0,2.3315604,0};
 							};
 							side="Empty";
 							class Attributes
@@ -4777,10 +4810,10 @@ class Mission
 				class Item3
 				{
 					dataType="Layer";
-					name="Heli deck";
+					name="Flight deck";
 					class Entities
 					{
-						items=3;
+						items=4;
 						class Item0
 						{
 							dataType="Object";
@@ -4952,9 +4985,26 @@ class Mission
 							type="EmptyDetectorArea10x10";
 							atlOffset=4.2814322;
 						};
+						class Item3
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={30540.607,9.6984386,30456.76};
+								angles[]={0,2.8352525,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="LPD_respawn = [west, this, ""Landing Platform Dock Ship""] call BIS_fnc_addRespawnPosition;";
+							};
+							id=1671;
+							type="WaterSpill_01_Medium_Foam_F";
+							atlOffset=195.658;
+						};
 					};
 					id=227;
-					atlOffset=49.175919;
+					atlOffset=167.68301;
 				};
 				class Item4
 				{
@@ -5320,23 +5370,26 @@ class Mission
 					state=1;
 					class Entities
 					{
-						items=3;
+						items=2;
 						class Item0
 						{
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={30572.33,12.12349,30409.438};
-								angles[]={0,3.8872671,0};
+								position[]={30574.789,16.903198,30412.461};
+								angles[]={1.3576519e-07,0.71795982,6.283185};
 							};
 							side="Empty";
 							class Attributes
 							{
+								createAsSimpleObject=1;
 								disableSimulation=1;
+								reportRemoteTargets=1;
+								receiveRemoteTargets=1;
 							};
-							id=1453;
-							type="Land_Destroyer_01_Boat_Rack_01_F";
-							atlOffset=11.120767;
+							id=1452;
+							type="EF_B_CombatBoat_AT_MJTF_Des";
+							atlOffset=0.99371624;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -5360,80 +5413,24 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={30577.66,12.123817,30415.207};
-								angles[]={0,3.8872671,0};
-							};
-							side="Empty";
-							flags=4;
-							class Attributes
-							{
-								disableSimulation=1;
-							};
-							id=1455;
-							type="Land_Destroyer_01_Boat_Rack_01_F";
-							atlOffset=0.0003194809;
-							class CustomAttributes
-							{
-								class Attribute0
-								{
-									property="allowDamage";
-									expression="_this allowdamage _value;";
-									class Value
-									{
-										class data
-										{
-											singleType="BOOL";
-											value=0;
-										};
-									};
-								};
-								nAttributes=1;
-							};
-						};
-						class Item2
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={30574.77,16.435886,30411.895};
-								angles[]={0,0.72565556,0};
+								position[]={30573.816,13.635199,30411.199};
+								angles[]={1.3576519e-07,0.71795982,6.283185};
 							};
 							side="Empty";
 							class Attributes
 							{
-								createAsSimpleObject=1;
-								disableSimulation=1;
-								reportRemoteTargets=1;
-								receiveRemoteTargets=1;
 							};
-							id=1452;
-							type="EF_B_CombatBoat_AT_MJTF_Des";
-							atlOffset=0.52640438;
-							class CustomAttributes
-							{
-								class Attribute0
-								{
-									property="allowDamage";
-									expression="_this allowdamage _value;";
-									class Value
-									{
-										class data
-										{
-											singleType="BOOL";
-											value=0;
-										};
-									};
-								};
-								nAttributes=1;
-							};
+							id=1639;
+							type="Land_EF_CombatBoat_Cradle";
+							atlOffset=11.110777;
 						};
 					};
 					id=1456;
-					atlOffset=0.26327991;
+					atlOffset=0.49185944;
 				};
 			};
 			id=177;
-			atlOffset=197.08636;
+			atlOffset=197.09587;
 		};
 		class Item17
 		{
@@ -5855,323 +5852,12 @@ class Mission
 			name="Carrier";
 			class Entities
 			{
-				items=3;
+				items=2;
 				class Item0
 				{
 					dataType="Layer";
-					name="MQ12 helipad";
-					state=1;
-					class Entities
-					{
-						items=7;
-						class Item0
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={30584.773,23.649002,30551.807};
-								angles[]={3.8974406e-09,5.5135498,2.4723823e-07};
-							};
-							side="Empty";
-							class Attributes
-							{
-							};
-							id=1475;
-							type="Land_HelipadSquare_F";
-							atlOffset=209.619;
-						};
-						class Item1
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={30572.801,23.88868,30551.258};
-								angles[]={0,0.78539819,0};
-							};
-							side="Empty";
-							class Attributes
-							{
-							};
-							id=1476;
-							type="PortableHelipadLight_01_green_F";
-							atlOffset=209.748;
-						};
-						class Item2
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={30584.461,23.88868,30563.131};
-								angles[]={0,0.78539819,0};
-							};
-							side="Empty";
-							class Attributes
-							{
-							};
-							id=1478;
-							type="PortableHelipadLight_01_green_F";
-							atlOffset=10.572567;
-						};
-						class Item3
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={30596.365,23.88868,30551.623};
-								angles[]={0,0.78539819,0};
-							};
-							side="Empty";
-							class Attributes
-							{
-							};
-							id=1479;
-							type="PortableHelipadLight_01_green_F";
-							atlOffset=6.3400173;
-						};
-						class Item4
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={30584.693,23.88868,30539.971};
-								angles[]={0,0.78539819,0};
-							};
-							side="Empty";
-							class Attributes
-							{
-							};
-							id=1480;
-							type="PortableHelipadLight_01_green_F";
-							atlOffset=209.748;
-						};
-						class Item5
-						{
-							dataType="Logic";
-							class PositionInfo
-							{
-								position[]={30588.152,23.778473,30548.59};
-								angles[]={0,3.1415927,0};
-							};
-							id=1466;
-							type="ModuleRespawnVehicle_F";
-							atlOffset=2.8610229e-05;
-							class CustomAttributes
-							{
-								class Attribute0
-								{
-									property="ModuleRespawnVehicle_F_ForcedRespawn";
-									expression="_this setVariable ['ForcedRespawn',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="0";
-										};
-									};
-								};
-								class Attribute1
-								{
-									property="ModuleRespawnVehicle_F_Init";
-									expression="_this setVariable ['Init',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="params[""_newVic"",""_oldVic""];" \n "[_newVic, [missionNamespace, ""Falcon_vicState""]] call BIS_fnc_loadVehicle;" \n "createVehicleCrew _newVic;" \n "group _newVic setGroupId [""Falcon""];" \n "";
-										};
-									};
-								};
-								class Attribute2
-								{
-									property="ModuleRespawnVehicle_F_RespawnWhenDisabled";
-									expression="_this setVariable ['RespawnWhenDisabled',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="BOOL";
-											value=1;
-										};
-									};
-								};
-								class Attribute3
-								{
-									property="ModuleRespawnVehicle_F_DesertedDistance";
-									expression="_this setVariable ['DesertedDistance',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="";
-										};
-									};
-								};
-								class Attribute4
-								{
-									property="ModuleRespawnVehicle_F_PositionType";
-									expression="_this setVariable ['PositionType',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="0";
-										};
-									};
-								};
-								class Attribute5
-								{
-									property="ModuleRespawnVehicle_F_RespawnCount";
-									expression="_this setVariable ['RespawnCount',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="20";
-										};
-									};
-								};
-								class Attribute6
-								{
-									property="ModuleRespawnVehicle_F_Position";
-									expression="_this setVariable ['Position',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="0";
-										};
-									};
-								};
-								class Attribute7
-								{
-									property="ModuleRespawnVehicle_F_Wreck";
-									expression="_this setVariable ['Wreck',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="0";
-										};
-									};
-								};
-								class Attribute8
-								{
-									property="ModuleRespawnVehicle_F_Delay";
-									expression="_this setVariable ['Delay',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="20";
-										};
-									};
-								};
-								class Attribute9
-								{
-									property="ModuleRespawnVehicle_F_ShowNotification";
-									expression="_this setVariable ['ShowNotification',_value,true];";
-									class Value
-									{
-										class data
-										{
-											singleType="STRING";
-											value="0";
-										};
-									};
-								};
-								nAttributes=10;
-							};
-						};
-						class Item6
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={30584.432,25.314819,30553.473};
-							};
-							side="West";
-							flags=6;
-							class Attributes
-							{
-								init="this spawn {" \n "    sleep 5;" \n "    [_this, [missionNamespace, ""Falcon_vicState""]] call BIS_fnc_saveVehicle;" \n "    group _this setGroupId [""Falcon""];" \n "};" \n "";
-								textures="Sand";
-								reportRemoteTargets=1;
-								reportOwnPosition=1;
-							};
-							id=1484;
-							type="B_T_UAV_03_dynamicLoadout_F";
-							atlOffset=2.8610229e-05;
-							class CustomAttributes
-							{
-								class Attribute0
-								{
-									property="VehicleCustomization";
-									expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
-									class Value
-									{
-										class data
-										{
-											singleType="ARRAY";
-											class value
-											{
-												items=2;
-												class Item0
-												{
-													class data
-													{
-														singleType="ARRAY";
-														class value
-														{
-															items=2;
-															class Item0
-															{
-																class data
-																{
-																	singleType="STRING";
-																	value="Sand";
-																};
-															};
-															class Item1
-															{
-																class data
-																{
-																	singleType="SCALAR";
-																	value=1;
-																};
-															};
-														};
-													};
-												};
-												class Item1
-												{
-													class data
-													{
-														singleType="ARRAY";
-													};
-												};
-											};
-										};
-									};
-								};
-								nAttributes=1;
-							};
-						};
-					};
-					id=1482;
-					atlOffset=209.74634;
-				};
-				class Item1
-				{
-					dataType="Layer";
 					name="Ship";
+					state=1;
 					class Entities
 					{
 						items=6;
@@ -6572,32 +6258,34 @@ class Mission
 					id=1491;
 					atlOffset=194.56134;
 				};
-				class Item2
+				class Item1
 				{
 					dataType="Layer";
-					name="Sentinels";
+					name="Flight deck";
+					state=1;
 					class Entities
 					{
-						items=4;
+						items=8;
 						class Item0
 						{
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={30658.309,25.633102,30490.461};
-								angles[]={0,2.2649837,0};
+								position[]={30492.094,26.205154,30640.977};
+								angles[]={0,1.2781016,0};
 							};
-							side="Empty";
+							side="West";
+							flags=6;
 							class Attributes
 							{
-								name="intro_sentinel1";
+								init="this spawn {" \n "    sleep 5;" \n "    [_this, [missionNamespace, ""Harpy_vicState""]] call BIS_fnc_saveVehicle;" \n "    group _this setGroupId [""Harpy""];" \n "};" \n "";
 								textures="DarkGreyCamo";
 								reportRemoteTargets=1;
 								reportOwnPosition=1;
 							};
-							id=1517;
-							type="B_UAV_05_F";
-							atlOffset=209.74899;
+							id=1494;
+							type="EF_QAV80_MJTF_Des";
+							atlOffset=3.6239624e-05;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -6652,7 +6340,7 @@ class Mission
 																class data
 																{
 																	singleType="STRING";
-																	value="wing_fold_l";
+																	value="wing_L_joint";
 																};
 															};
 															class Item1
@@ -6678,20 +6366,21 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={30677.598,25.635117,30509.869};
-								angles[]={0,2.3217068,0};
+								position[]={30552.07,26.176041,30675.951};
+								angles[]={0,3.5358713,0};
 							};
-							side="Empty";
+							side="West";
+							flags=6;
 							class Attributes
 							{
-								name="intro_sentinel2";
+								init="this spawn {" \n "    sleep 5;" \n "    [_this, [missionNamespace, ""stealthHarpy_vicState""]] call BIS_fnc_saveVehicle;" \n "    group _this setGroupId [""Harpy (stealth)""];" \n "};" \n "";
 								textures="DarkGreyCamo";
 								reportRemoteTargets=1;
 								reportOwnPosition=1;
 							};
-							id=1516;
-							type="B_UAV_05_F";
-							atlOffset=209.75101;
+							id=1497;
+							type="EF_QAV80_Stealth_MJTF_Des";
+							atlOffset=2.2888184e-05;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -6746,7 +6435,7 @@ class Mission
 																class data
 																{
 																	singleType="STRING";
-																	value="wing_fold_l";
+																	value="wing_L_joint";
 																};
 															};
 															class Item1
@@ -6772,20 +6461,21 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={30608.16,25.640102,30624.074};
-								angles[]={0,2.3566656,0};
+								position[]={30554.385,25.593109,30577.428};
+								angles[]={0,0.83583814,0};
 							};
-							side="Empty";
+							side="West";
+							flags=2;
 							class Attributes
 							{
-								name="intro_sentinel4";
+								init="this spawn {" \n "    sleep 5;" \n "    [_this, [missionNamespace, ""Sentinel_vicState""]] call BIS_fnc_saveVehicle;" \n "    group _this setGroupId [""Sentinel""];" \n "};" \n "";
 								textures="DarkGreyCamo";
 								reportRemoteTargets=1;
 								reportOwnPosition=1;
 							};
-							id=1515;
+							id=1500;
 							type="B_UAV_05_F";
-							atlOffset=209.756;
+							atlOffset=209.709;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -6863,22 +6553,1066 @@ class Mission
 						};
 						class Item3
 						{
-							dataType="Marker";
-							position[]={27510.154,3.2339647,24048.516};
-							name="sentinel_loiter_center";
-							type="mil_circle";
-							colorName="ColorUNKNOWN";
-							alpha=0;
-							id=1525;
-							atlOffset=1.2917992;
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={30483.102,24.969254,30641.5};
+								angles[]={0,1.4322456,-0};
+							};
+							id=1460;
+							type="ModuleRespawnVehicle_F";
+							atlOffset=1.177145;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="ModuleRespawnVehicle_F_ForcedRespawn";
+									expression="_this setVariable ['ForcedRespawn',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="ModuleRespawnVehicle_F_Init";
+									expression="_this setVariable ['Init',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="params[""_newVic"",""_oldVic""];" \n "[_newVic, [missionNamespace, ""Harpy_vicState""]] call BIS_fnc_loadVehicle;" \n "createVehicleCrew _newVic;" \n "group _newVic setGroupId [""Harpy""];" \n "";
+										};
+									};
+								};
+								class Attribute2
+								{
+									property="ModuleRespawnVehicle_F_RespawnWhenDisabled";
+									expression="_this setVariable ['RespawnWhenDisabled',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								class Attribute3
+								{
+									property="ModuleRespawnVehicle_F_DesertedDistance";
+									expression="_this setVariable ['DesertedDistance',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="";
+										};
+									};
+								};
+								class Attribute4
+								{
+									property="ModuleRespawnVehicle_F_PositionType";
+									expression="_this setVariable ['PositionType',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute5
+								{
+									property="ModuleRespawnVehicle_F_RespawnCount";
+									expression="_this setVariable ['RespawnCount',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="20";
+										};
+									};
+								};
+								class Attribute6
+								{
+									property="ModuleRespawnVehicle_F_Position";
+									expression="_this setVariable ['Position',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute7
+								{
+									property="ModuleRespawnVehicle_F_Wreck";
+									expression="_this setVariable ['Wreck',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute8
+								{
+									property="ModuleRespawnVehicle_F_Delay";
+									expression="_this setVariable ['Delay',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="20";
+										};
+									};
+								};
+								class Attribute9
+								{
+									property="ModuleRespawnVehicle_F_ShowNotification";
+									expression="_this setVariable ['ShowNotification',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								nAttributes=10;
+							};
+						};
+						class Item4
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={30550.184,24.443573,30685.133};
+								angles[]={0,3.6657662,-0};
+							};
+							id=1464;
+							type="ModuleRespawnVehicle_F";
+							atlOffset=0.6807251;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="ModuleRespawnVehicle_F_ForcedRespawn";
+									expression="_this setVariable ['ForcedRespawn',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="ModuleRespawnVehicle_F_Init";
+									expression="_this setVariable ['Init',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="params[""_newVic"",""_oldVic""];" \n "[_newVic, [missionNamespace, ""stealthHarpy_vicState""]] call BIS_fnc_loadVehicle;" \n "createVehicleCrew _newVic;" \n "group _newVic setGroupId [""Harpy (stealth)""];" \n "";
+										};
+									};
+								};
+								class Attribute2
+								{
+									property="ModuleRespawnVehicle_F_RespawnWhenDisabled";
+									expression="_this setVariable ['RespawnWhenDisabled',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								class Attribute3
+								{
+									property="ModuleRespawnVehicle_F_DesertedDistance";
+									expression="_this setVariable ['DesertedDistance',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="";
+										};
+									};
+								};
+								class Attribute4
+								{
+									property="ModuleRespawnVehicle_F_PositionType";
+									expression="_this setVariable ['PositionType',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute5
+								{
+									property="ModuleRespawnVehicle_F_RespawnCount";
+									expression="_this setVariable ['RespawnCount',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="20";
+										};
+									};
+								};
+								class Attribute6
+								{
+									property="ModuleRespawnVehicle_F_Position";
+									expression="_this setVariable ['Position',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute7
+								{
+									property="ModuleRespawnVehicle_F_Wreck";
+									expression="_this setVariable ['Wreck',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute8
+								{
+									property="ModuleRespawnVehicle_F_Delay";
+									expression="_this setVariable ['Delay',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="20";
+										};
+									};
+								};
+								class Attribute9
+								{
+									property="ModuleRespawnVehicle_F_ShowNotification";
+									expression="_this setVariable ['ShowNotification',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								nAttributes=10;
+							};
+						};
+						class Item5
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={30544.523,23.778473,30580.008};
+								angles[]={-0,0.77363074,0};
+							};
+							id=1467;
+							type="ModuleRespawnVehicle_F";
+							atlOffset=2.6702881e-05;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="ModuleRespawnVehicle_F_ForcedRespawn";
+									expression="_this setVariable ['ForcedRespawn',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="ModuleRespawnVehicle_F_Init";
+									expression="_this setVariable ['Init',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="params[""_newVic"",""_oldVic""];" \n "[_newVic, [missionNamespace, ""Sentinel_vicState""]] call BIS_fnc_loadVehicle;" \n "createVehicleCrew _newVic;" \n "group _newVic setGroupId [""Sentinel""];" \n "";
+										};
+									};
+								};
+								class Attribute2
+								{
+									property="ModuleRespawnVehicle_F_RespawnWhenDisabled";
+									expression="_this setVariable ['RespawnWhenDisabled',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								class Attribute3
+								{
+									property="ModuleRespawnVehicle_F_DesertedDistance";
+									expression="_this setVariable ['DesertedDistance',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="";
+										};
+									};
+								};
+								class Attribute4
+								{
+									property="ModuleRespawnVehicle_F_PositionType";
+									expression="_this setVariable ['PositionType',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute5
+								{
+									property="ModuleRespawnVehicle_F_RespawnCount";
+									expression="_this setVariable ['RespawnCount',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="20";
+										};
+									};
+								};
+								class Attribute6
+								{
+									property="ModuleRespawnVehicle_F_Position";
+									expression="_this setVariable ['Position',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute7
+								{
+									property="ModuleRespawnVehicle_F_Wreck";
+									expression="_this setVariable ['Wreck',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								class Attribute8
+								{
+									property="ModuleRespawnVehicle_F_Delay";
+									expression="_this setVariable ['Delay',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="20";
+										};
+									};
+								};
+								class Attribute9
+								{
+									property="ModuleRespawnVehicle_F_ShowNotification";
+									expression="_this setVariable ['ShowNotification',_value,true];";
+									class Value
+									{
+										class data
+										{
+											singleType="STRING";
+											value="0";
+										};
+									};
+								};
+								nAttributes=10;
+							};
+						};
+						class Item6
+						{
+							dataType="Layer";
+							name="MQ12 helipad";
+							state=1;
+							class Entities
+							{
+								items=7;
+								class Item0
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30584.773,23.649002,30551.807};
+										angles[]={3.8974406e-09,5.5135498,2.4723823e-07};
+									};
+									side="Empty";
+									class Attributes
+									{
+									};
+									id=1475;
+									type="Land_HelipadSquare_F";
+									atlOffset=209.619;
+								};
+								class Item1
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30572.801,23.88868,30551.258};
+										angles[]={0,0.78539819,0};
+									};
+									side="Empty";
+									class Attributes
+									{
+									};
+									id=1476;
+									type="PortableHelipadLight_01_green_F";
+									atlOffset=209.748;
+								};
+								class Item2
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30584.461,23.88868,30563.131};
+										angles[]={0,0.78539819,0};
+									};
+									side="Empty";
+									class Attributes
+									{
+									};
+									id=1478;
+									type="PortableHelipadLight_01_green_F";
+									atlOffset=10.572567;
+								};
+								class Item3
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30596.365,23.88868,30551.623};
+										angles[]={0,0.78539819,0};
+									};
+									side="Empty";
+									class Attributes
+									{
+									};
+									id=1479;
+									type="PortableHelipadLight_01_green_F";
+									atlOffset=6.3400173;
+								};
+								class Item4
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30584.693,23.88868,30539.971};
+										angles[]={0,0.78539819,0};
+									};
+									side="Empty";
+									class Attributes
+									{
+									};
+									id=1480;
+									type="PortableHelipadLight_01_green_F";
+									atlOffset=209.748;
+								};
+								class Item5
+								{
+									dataType="Logic";
+									class PositionInfo
+									{
+										position[]={30588.152,23.778473,30548.59};
+										angles[]={0,3.1415927,0};
+									};
+									id=1466;
+									type="ModuleRespawnVehicle_F";
+									atlOffset=2.8610229e-05;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="ModuleRespawnVehicle_F_ForcedRespawn";
+											expression="_this setVariable ['ForcedRespawn',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="0";
+												};
+											};
+										};
+										class Attribute1
+										{
+											property="ModuleRespawnVehicle_F_Init";
+											expression="_this setVariable ['Init',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="params[""_newVic"",""_oldVic""];" \n "[_newVic, [missionNamespace, ""Falcon_vicState""]] call BIS_fnc_loadVehicle;" \n "createVehicleCrew _newVic;" \n "group _newVic setGroupId [""Falcon""];" \n "";
+												};
+											};
+										};
+										class Attribute2
+										{
+											property="ModuleRespawnVehicle_F_RespawnWhenDisabled";
+											expression="_this setVariable ['RespawnWhenDisabled',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="BOOL";
+													value=1;
+												};
+											};
+										};
+										class Attribute3
+										{
+											property="ModuleRespawnVehicle_F_DesertedDistance";
+											expression="_this setVariable ['DesertedDistance',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="";
+												};
+											};
+										};
+										class Attribute4
+										{
+											property="ModuleRespawnVehicle_F_PositionType";
+											expression="_this setVariable ['PositionType',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="0";
+												};
+											};
+										};
+										class Attribute5
+										{
+											property="ModuleRespawnVehicle_F_RespawnCount";
+											expression="_this setVariable ['RespawnCount',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="20";
+												};
+											};
+										};
+										class Attribute6
+										{
+											property="ModuleRespawnVehicle_F_Position";
+											expression="_this setVariable ['Position',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="0";
+												};
+											};
+										};
+										class Attribute7
+										{
+											property="ModuleRespawnVehicle_F_Wreck";
+											expression="_this setVariable ['Wreck',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="0";
+												};
+											};
+										};
+										class Attribute8
+										{
+											property="ModuleRespawnVehicle_F_Delay";
+											expression="_this setVariable ['Delay',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="20";
+												};
+											};
+										};
+										class Attribute9
+										{
+											property="ModuleRespawnVehicle_F_ShowNotification";
+											expression="_this setVariable ['ShowNotification',_value,true];";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="0";
+												};
+											};
+										};
+										nAttributes=10;
+									};
+								};
+								class Item6
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30584.432,25.314819,30553.473};
+									};
+									side="West";
+									flags=6;
+									class Attributes
+									{
+										init="this spawn {" \n "    sleep 5;" \n "    [_this, [missionNamespace, ""Falcon_vicState""]] call BIS_fnc_saveVehicle;" \n "    group _this setGroupId [""Falcon""];" \n "};" \n "";
+										textures="Sand";
+										reportRemoteTargets=1;
+										reportOwnPosition=1;
+									};
+									id=1484;
+									type="B_T_UAV_03_dynamicLoadout_F";
+									atlOffset=2.8610229e-05;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="VehicleCustomization";
+											expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+											class Value
+											{
+												class data
+												{
+													singleType="ARRAY";
+													class value
+													{
+														items=2;
+														class Item0
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=2;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="Sand";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=1;
+																		};
+																	};
+																};
+															};
+														};
+														class Item1
+														{
+															class data
+															{
+																singleType="ARRAY";
+															};
+														};
+													};
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+							};
+							id=1482;
+							atlOffset=209.74634;
+						};
+						class Item7
+						{
+							dataType="Layer";
+							name="Sentinels";
+							state=1;
+							class Entities
+							{
+								items=4;
+								class Item0
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30658.309,25.633102,30490.461};
+										angles[]={0,2.2649837,0};
+									};
+									side="Empty";
+									class Attributes
+									{
+										name="intro_sentinel1";
+										textures="DarkGreyCamo";
+										reportRemoteTargets=1;
+										reportOwnPosition=1;
+									};
+									id=1517;
+									type="B_UAV_05_F";
+									atlOffset=209.74899;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="VehicleCustomization";
+											expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+											class Value
+											{
+												class data
+												{
+													singleType="ARRAY";
+													class value
+													{
+														items=2;
+														class Item0
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=2;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="DarkGreyCamo";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=1;
+																		};
+																	};
+																};
+															};
+														};
+														class Item1
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=2;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="wing_fold_l";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=0;
+																		};
+																	};
+																};
+															};
+														};
+													};
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+								class Item1
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30677.598,25.635117,30509.869};
+										angles[]={0,2.3217068,0};
+									};
+									side="Empty";
+									class Attributes
+									{
+										name="intro_sentinel2";
+										textures="DarkGreyCamo";
+										reportRemoteTargets=1;
+										reportOwnPosition=1;
+									};
+									id=1516;
+									type="B_UAV_05_F";
+									atlOffset=209.75101;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="VehicleCustomization";
+											expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+											class Value
+											{
+												class data
+												{
+													singleType="ARRAY";
+													class value
+													{
+														items=2;
+														class Item0
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=2;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="DarkGreyCamo";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=1;
+																		};
+																	};
+																};
+															};
+														};
+														class Item1
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=2;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="wing_fold_l";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=0;
+																		};
+																	};
+																};
+															};
+														};
+													};
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+								class Item2
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={30608.16,25.640102,30624.074};
+										angles[]={0,2.3566656,0};
+									};
+									side="Empty";
+									class Attributes
+									{
+										name="intro_sentinel4";
+										textures="DarkGreyCamo";
+										reportRemoteTargets=1;
+										reportOwnPosition=1;
+									};
+									id=1515;
+									type="B_UAV_05_F";
+									atlOffset=209.756;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="VehicleCustomization";
+											expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+											class Value
+											{
+												class data
+												{
+													singleType="ARRAY";
+													class value
+													{
+														items=2;
+														class Item0
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=2;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="DarkGreyCamo";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=1;
+																		};
+																	};
+																};
+															};
+														};
+														class Item1
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=2;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="wing_fold_l";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=0;
+																		};
+																	};
+																};
+															};
+														};
+													};
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+								class Item3
+								{
+									dataType="Marker";
+									position[]={27510.154,3.2339647,24048.516};
+									name="sentinel_loiter_center";
+									type="mil_circle";
+									colorName="ColorUNKNOWN";
+									alpha=0;
+									id=1525;
+									atlOffset=1.2917992;
+								};
+							};
+							id=1524;
+							atlOffset=175.41354;
 						};
 					};
-					id=1524;
-					atlOffset=175.41354;
+					id=1666;
+					atlOffset=204.6911;
 				};
 			};
 			id=312;
-			atlOffset=200.81616;
+			atlOffset=199.62622;
 		};
 		class Item28
 		{
@@ -9121,7 +9855,6 @@ class Mission
 		{
 			dataType="Layer";
 			name="map cover";
-			state=1;
 			class Entities
 			{
 				items=3;
@@ -11050,103 +11783,6 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={28652.891,0.0014388561,22215.947};
-						angles[]={0,0.84784734,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1038;
-					type="O_T_Soldier_F";
-					atlOffset=127.89069;
-				};
-				class Item1
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28652.891,3.2732475,22215.947};
-						angles[]={0,0.84784734,0};
-					};
-					side="East";
-					flags=2;
-					class Attributes
-					{
-					};
-					id=1039;
-					type="O_T_Soldier_F";
-					atlOffset=131.16249;
-				};
-				class Item2
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28652.891,3.2732475,22215.947};
-						angles[]={0,0.84784734,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1040;
-					type="O_T_Soldier_F";
-					atlOffset=131.16249;
-				};
-				class Item3
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28652.891,3.2732475,22215.947};
-						angles[]={0,0.84784734,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1041;
-					type="O_T_Soldier_F";
-					atlOffset=131.16249;
-				};
-				class Item4
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28652.891,3.2732475,22215.947};
-						angles[]={0,0.84784734,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1042;
-					type="O_T_Soldier_F";
-					atlOffset=131.16249;
-				};
-				class Item5
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28652.891,3.2732475,22215.947};
-						angles[]={0,0.84784734,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1043;
-					type="O_T_Soldier_F";
-					atlOffset=131.16249;
-				};
-				class Item6
-				{
-					dataType="Object";
-					class PositionInfo
-					{
 						position[]={28669.92,0.0014388561,22214.051};
 						angles[]={0,0.84784734,0};
 					};
@@ -11158,7 +11794,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=132.444;
 				};
-				class Item7
+				class Item1
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11174,7 +11810,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=135.5;
 				};
-				class Item8
+				class Item2
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11190,7 +11826,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=135.5;
 				};
-				class Item9
+				class Item3
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11206,7 +11842,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=135.5;
 				};
-				class Item10
+				class Item4
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11222,7 +11858,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=135.5;
 				};
-				class Item11
+				class Item5
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11237,6 +11873,103 @@ class Mission
 					id=1051;
 					type="O_T_Soldier_F";
 					atlOffset=135.5;
+				};
+				class Item6
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28149.789,-0.84542394,20477.729};
+						angles[]={0,0.84784603,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1656;
+					type="O_T_Soldier_F";
+					atlOffset=128.38;
+				};
+				class Item7
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28149.789,2.2105823,20477.729};
+						angles[]={0,0.84784603,0};
+					};
+					side="East";
+					flags=2;
+					class Attributes
+					{
+					};
+					id=1657;
+					type="O_T_Soldier_F";
+					atlOffset=131.436;
+				};
+				class Item8
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28149.789,2.2105823,20477.729};
+						angles[]={0,0.84784603,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1658;
+					type="O_T_Soldier_F";
+					atlOffset=131.436;
+				};
+				class Item9
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28149.789,2.2105823,20477.729};
+						angles[]={0,0.84784603,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1659;
+					type="O_T_Soldier_F";
+					atlOffset=131.436;
+				};
+				class Item10
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28149.789,2.2105823,20477.729};
+						angles[]={0,0.84784603,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1660;
+					type="O_T_Soldier_F";
+					atlOffset=131.436;
+				};
+				class Item11
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28149.789,2.2105823,20477.729};
+						angles[]={0,0.84784603,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1661;
+					type="O_T_Soldier_F";
+					atlOffset=131.436;
 				};
 			};
 			class Attributes
@@ -11254,8 +11987,8 @@ class Mission
 					class Item0
 					{
 						linkID=0;
-						item0=1038;
-						item1=1037;
+						item0=1046;
+						item1=1045;
 						class CustomData
 						{
 							role=1;
@@ -11264,8 +11997,8 @@ class Mission
 					class Item1
 					{
 						linkID=1;
-						item0=1039;
-						item1=1037;
+						item0=1047;
+						item1=1045;
 						class CustomData
 						{
 							role=2;
@@ -11275,8 +12008,8 @@ class Mission
 					class Item2
 					{
 						linkID=2;
-						item0=1040;
-						item1=1037;
+						item0=1048;
+						item1=1045;
 						class CustomData
 						{
 							role=2;
@@ -11286,8 +12019,8 @@ class Mission
 					class Item3
 					{
 						linkID=3;
-						item0=1041;
-						item1=1037;
+						item0=1049;
+						item1=1045;
 						class CustomData
 						{
 							role=2;
@@ -11297,8 +12030,8 @@ class Mission
 					class Item4
 					{
 						linkID=4;
-						item0=1042;
-						item1=1037;
+						item0=1050;
+						item1=1045;
 						class CustomData
 						{
 							role=2;
@@ -11308,8 +12041,8 @@ class Mission
 					class Item5
 					{
 						linkID=5;
-						item0=1043;
-						item1=1037;
+						item0=1051;
+						item1=1045;
 						class CustomData
 						{
 							role=2;
@@ -11319,8 +12052,8 @@ class Mission
 					class Item6
 					{
 						linkID=6;
-						item0=1046;
-						item1=1045;
+						item0=1656;
+						item1=1655;
 						class CustomData
 						{
 							role=1;
@@ -11329,8 +12062,8 @@ class Mission
 					class Item7
 					{
 						linkID=7;
-						item0=1047;
-						item1=1045;
+						item0=1657;
+						item1=1655;
 						class CustomData
 						{
 							role=2;
@@ -11340,8 +12073,8 @@ class Mission
 					class Item8
 					{
 						linkID=8;
-						item0=1048;
-						item1=1045;
+						item0=1658;
+						item1=1655;
 						class CustomData
 						{
 							role=2;
@@ -11351,8 +12084,8 @@ class Mission
 					class Item9
 					{
 						linkID=9;
-						item0=1049;
-						item1=1045;
+						item0=1659;
+						item1=1655;
 						class CustomData
 						{
 							role=2;
@@ -11362,8 +12095,8 @@ class Mission
 					class Item10
 					{
 						linkID=10;
-						item0=1050;
-						item1=1045;
+						item0=1660;
+						item1=1655;
 						class CustomData
 						{
 							role=2;
@@ -11373,8 +12106,8 @@ class Mission
 					class Item11
 					{
 						linkID=11;
-						item0=1051;
-						item1=1045;
+						item0=1661;
+						item1=1655;
 						class CustomData
 						{
 							role=2;
@@ -11384,7 +12117,7 @@ class Mission
 				};
 			};
 			id=1036;
-			atlOffset=128.3802;
+			atlOffset=128.38;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -11408,20 +12141,17 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={28149.789,2.4251442,20477.678};
+				position[]={28159.385,2.4195745,20449.457};
 				angles[]={0,0.84784734,0};
 			};
 			side="East";
-			flags=2;
 			class Attributes
 			{
 				textures="Grey";
-				reportRemoteTargets=1;
-				receiveRemoteTargets=1;
 			};
-			id=1037;
-			type="EF_O_CombatBoat_AT_OPF_T";
-			atlOffset=128.3802;
+			id=1045;
+			type="EF_O_CombatBoat_HMG_OPF_T";
+			atlOffset=127.85239;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -11595,296 +12325,12 @@ class Mission
 		};
 		class Item84
 		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={28159.385,2.7129276,20449.457};
-				angles[]={0,0.84784734,0};
-			};
-			side="East";
-			class Attributes
-			{
-				textures="Grey";
-			};
-			id=1045;
-			type="EF_O_CombatBoat_HMG_OPF_T";
-			atlOffset=128.14574;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="VehicleCustomization";
-					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
-					class Value
-					{
-						class data
-						{
-							singleType="ARRAY";
-							class value
-							{
-								items=2;
-								class Item0
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=2;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="Grey";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-										};
-									};
-								};
-								class Item1
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=14;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="armor_front";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item2
-											{
-												class data
-												{
-													singleType="STRING";
-													value="armor_mid";
-												};
-											};
-											class Item3
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item4
-											{
-												class data
-												{
-													singleType="STRING";
-													value="armor_rear";
-												};
-											};
-											class Item5
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item6
-											{
-												class data
-												{
-													singleType="STRING";
-													value="mg2_turret_armor";
-												};
-											};
-											class Item7
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item8
-											{
-												class data
-												{
-													singleType="STRING";
-													value="mg3_turret_armor";
-												};
-											};
-											class Item9
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item10
-											{
-												class data
-												{
-													singleType="STRING";
-													value="mg4_turret_armor";
-												};
-											};
-											class Item11
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item12
-											{
-												class data
-												{
-													singleType="STRING";
-													value="mg5_turret_armor";
-												};
-											};
-											class Item13
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-										};
-									};
-								};
-							};
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
-		class Item85
-		{
 			dataType="Group";
 			side="East";
 			class Entities
 			{
 				items=12;
 				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={21794.635,0.48587516,22409.846};
-						angles[]={0,0.74431843,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1053;
-					type="O_T_Soldier_F";
-					atlOffset=94.766724;
-				};
-				class Item1
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={21794.635,3.7576838,22409.846};
-						angles[]={0,0.74431843,0};
-					};
-					side="East";
-					flags=2;
-					class Attributes
-					{
-					};
-					id=1054;
-					type="O_T_Soldier_F";
-					atlOffset=98.038536;
-				};
-				class Item2
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={21794.635,3.7576838,22409.846};
-						angles[]={0,0.74431843,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1055;
-					type="O_T_Soldier_F";
-					atlOffset=98.038536;
-				};
-				class Item3
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={21794.635,3.7576838,22409.846};
-						angles[]={0,0.74431843,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1056;
-					type="O_T_Soldier_F";
-					atlOffset=98.038536;
-				};
-				class Item4
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={21794.635,3.7576838,22409.846};
-						angles[]={0,0.74431843,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1057;
-					type="O_T_Soldier_F";
-					atlOffset=98.038536;
-				};
-				class Item5
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={21794.635,3.7576838,22409.846};
-						angles[]={0,0.74431843,0};
-					};
-					side="East";
-					class Attributes
-					{
-					};
-					id=1058;
-					type="O_T_Soldier_F";
-					atlOffset=98.038536;
-				};
-				class Item6
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11900,7 +12346,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=90.974487;
 				};
-				class Item7
+				class Item1
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11916,7 +12362,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=94.030495;
 				};
-				class Item8
+				class Item2
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11932,7 +12378,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=94.030495;
 				};
-				class Item9
+				class Item3
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11948,7 +12394,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=94.030495;
 				};
-				class Item10
+				class Item4
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11964,7 +12410,7 @@ class Mission
 					type="O_T_Soldier_F";
 					atlOffset=94.030495;
 				};
-				class Item11
+				class Item5
 				{
 					dataType="Object";
 					class PositionInfo
@@ -11979,6 +12425,103 @@ class Mission
 					id=1064;
 					type="O_T_Soldier_F";
 					atlOffset=94.030495;
+				};
+				class Item6
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={21794.635,0.0011489391,22409.846};
+						angles[]={0,0.74431312,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1649;
+					type="O_T_Soldier_F";
+					atlOffset=94.281998;
+				};
+				class Item7
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={21794.635,3.0571551,22409.846};
+						angles[]={0,0.74431312,0};
+					};
+					side="East";
+					flags=2;
+					class Attributes
+					{
+					};
+					id=1650;
+					type="O_T_Soldier_F";
+					atlOffset=97.338005;
+				};
+				class Item8
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={21794.635,3.0571551,22409.846};
+						angles[]={0,0.74431312,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1651;
+					type="O_T_Soldier_F";
+					atlOffset=97.338005;
+				};
+				class Item9
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={21794.635,3.0571551,22409.846};
+						angles[]={0,0.74431312,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1652;
+					type="O_T_Soldier_F";
+					atlOffset=97.338005;
+				};
+				class Item10
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={21794.635,3.0571551,22409.846};
+						angles[]={0,0.74431312,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1653;
+					type="O_T_Soldier_F";
+					atlOffset=97.338005;
+				};
+				class Item11
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={21794.635,3.0571551,22409.846};
+						angles[]={0,0.74431312,0};
+					};
+					side="East";
+					class Attributes
+					{
+					};
+					id=1654;
+					type="O_T_Soldier_F";
+					atlOffset=97.338005;
 				};
 			};
 			class Attributes
@@ -11996,8 +12539,8 @@ class Mission
 					class Item0
 					{
 						linkID=0;
-						item0=1053;
-						item1=1065;
+						item0=1059;
+						item1=1066;
 						class CustomData
 						{
 							role=1;
@@ -12006,8 +12549,8 @@ class Mission
 					class Item1
 					{
 						linkID=1;
-						item0=1054;
-						item1=1065;
+						item0=1060;
+						item1=1066;
 						class CustomData
 						{
 							role=2;
@@ -12017,8 +12560,8 @@ class Mission
 					class Item2
 					{
 						linkID=2;
-						item0=1055;
-						item1=1065;
+						item0=1061;
+						item1=1066;
 						class CustomData
 						{
 							role=2;
@@ -12028,8 +12571,8 @@ class Mission
 					class Item3
 					{
 						linkID=3;
-						item0=1056;
-						item1=1065;
+						item0=1062;
+						item1=1066;
 						class CustomData
 						{
 							role=2;
@@ -12039,8 +12582,8 @@ class Mission
 					class Item4
 					{
 						linkID=4;
-						item0=1057;
-						item1=1065;
+						item0=1063;
+						item1=1066;
 						class CustomData
 						{
 							role=2;
@@ -12050,8 +12593,8 @@ class Mission
 					class Item5
 					{
 						linkID=5;
-						item0=1058;
-						item1=1065;
+						item0=1064;
+						item1=1066;
 						class CustomData
 						{
 							role=2;
@@ -12061,8 +12604,8 @@ class Mission
 					class Item6
 					{
 						linkID=6;
-						item0=1059;
-						item1=1066;
+						item0=1649;
+						item1=1648;
 						class CustomData
 						{
 							role=1;
@@ -12071,8 +12614,8 @@ class Mission
 					class Item7
 					{
 						linkID=7;
-						item0=1060;
-						item1=1066;
+						item0=1650;
+						item1=1648;
 						class CustomData
 						{
 							role=2;
@@ -12082,8 +12625,8 @@ class Mission
 					class Item8
 					{
 						linkID=8;
-						item0=1061;
-						item1=1066;
+						item0=1651;
+						item1=1648;
 						class CustomData
 						{
 							role=2;
@@ -12093,8 +12636,8 @@ class Mission
 					class Item9
 					{
 						linkID=9;
-						item0=1062;
-						item1=1066;
+						item0=1652;
+						item1=1648;
 						class CustomData
 						{
 							role=2;
@@ -12104,8 +12647,8 @@ class Mission
 					class Item10
 					{
 						linkID=10;
-						item0=1063;
-						item1=1066;
+						item0=1653;
+						item1=1648;
 						class CustomData
 						{
 							role=2;
@@ -12115,8 +12658,8 @@ class Mission
 					class Item11
 					{
 						linkID=11;
-						item0=1064;
-						item1=1066;
+						item0=1654;
+						item1=1648;
 						class CustomData
 						{
 							role=2;
@@ -12126,7 +12669,7 @@ class Mission
 				};
 			};
 			id=1052;
-			atlOffset=94.282288;
+			atlOffset=94.281998;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -12145,197 +12688,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item86
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={21794.635,3.2718086,22409.795};
-				angles[]={0,0.74431843,0};
-			};
-			side="East";
-			flags=2;
-			class Attributes
-			{
-				textures="Grey";
-				reportRemoteTargets=1;
-				receiveRemoteTargets=1;
-			};
-			id=1065;
-			type="EF_O_CombatBoat_AT_OPF_T";
-			atlOffset=94.282288;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="VehicleCustomization";
-					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
-					class Value
-					{
-						class data
-						{
-							singleType="ARRAY";
-							class value
-							{
-								items=2;
-								class Item0
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=2;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="Grey";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-										};
-									};
-								};
-								class Item1
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=14;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="armor_front";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item2
-											{
-												class data
-												{
-													singleType="STRING";
-													value="armor_mid";
-												};
-											};
-											class Item3
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item4
-											{
-												class data
-												{
-													singleType="STRING";
-													value="armor_rear";
-												};
-											};
-											class Item5
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item6
-											{
-												class data
-												{
-													singleType="STRING";
-													value="mg2_turret_armor";
-												};
-											};
-											class Item7
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item8
-											{
-												class data
-												{
-													singleType="STRING";
-													value="mg3_turret_armor";
-												};
-											};
-											class Item9
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item10
-											{
-												class data
-												{
-													singleType="STRING";
-													value="mg4_turret_armor";
-												};
-											};
-											class Item11
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-											class Item12
-											{
-												class data
-												{
-													singleType="STRING";
-													value="mg5_turret_armor";
-												};
-											};
-											class Item13
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-										};
-									};
-								};
-							};
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
-		class Item87
+		class Item85
 		{
 			dataType="Object";
 			class PositionInfo
@@ -12522,7 +12875,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item88
+		class Item86
 		{
 			dataType="Group";
 			side="West";
@@ -12601,7 +12954,7 @@ class Mission
 			id=1067;
 			atlOffset=32.457443;
 		};
-		class Item89
+		class Item87
 		{
 			dataType="Object";
 			class PositionInfo
@@ -12621,7 +12974,7 @@ class Mission
 			type="B_T_UAV_03_dynamicLoadout_F";
 			atlOffset=32.457443;
 		};
-		class Item90
+		class Item88
 		{
 			dataType="Object";
 			class PositionInfo
@@ -12654,7 +13007,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item91
+		class Item89
 		{
 			dataType="Layer";
 			name="Cape Strigla";
@@ -14728,7 +15081,7 @@ class Mission
 			id=1101;
 			atlOffset=10.051239;
 		};
-		class Item92
+		class Item90
 		{
 			dataType="Layer";
 			name="Polimista";
@@ -14757,7 +15110,7 @@ class Mission
 			id=1141;
 			atlOffset=0.8993597;
 		};
-		class Item93
+		class Item91
 		{
 			dataType="Layer";
 			name="Pefkas Bay";
@@ -15000,7 +15353,7 @@ class Mission
 			id=1185;
 			atlOffset=0.018671989;
 		};
-		class Item94
+		class Item92
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15017,7 +15370,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_medevac_F";
 			atlOffset=-9.5367432e-06;
 		};
-		class Item95
+		class Item93
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15034,7 +15387,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_covered_F";
 			atlOffset=7.4386597e-05;
 		};
-		class Item96
+		class Item94
 		{
 			dataType="Group";
 			side="East";
@@ -15142,7 +15495,7 @@ class Mission
 			id=1206;
 			atlOffset=41.032646;
 		};
-		class Item97
+		class Item95
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15160,7 +15513,7 @@ class Mission
 			type="O_Heli_Transport_04_F";
 			atlOffset=41.032646;
 		};
-		class Item98
+		class Item96
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15177,7 +15530,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_ammo_F";
 			atlOffset=-0.00013542175;
 		};
-		class Item99
+		class Item97
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15194,7 +15547,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_box_F";
 			atlOffset=3.0517578e-05;
 		};
-		class Item100
+		class Item98
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15211,7 +15564,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_fuel_F";
 			atlOffset=4.0054321e-05;
 		};
-		class Item101
+		class Item99
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15228,7 +15581,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_repair_F";
 			atlOffset=7.2479248e-05;
 		};
-		class Item102
+		class Item100
 		{
 			dataType="Group";
 			side="East";
@@ -15336,7 +15689,7 @@ class Mission
 			id=1225;
 			atlOffset=-5.3405762e-05;
 		};
-		class Item103
+		class Item101
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15353,7 +15706,7 @@ class Mission
 			type="O_APC_Tracked_02_cannon_F";
 			atlOffset=-5.3405762e-05;
 		};
-		class Item104
+		class Item102
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15370,7 +15723,7 @@ class Mission
 			type="O_APC_Tracked_02_30mm_lxWS";
 			atlOffset=7.6293945e-06;
 		};
-		class Item105
+		class Item103
 		{
 			dataType="Group";
 			side="East";
@@ -15476,7 +15829,7 @@ class Mission
 			id=1234;
 			atlOffset=7.6293945e-06;
 		};
-		class Item106
+		class Item104
 		{
 			dataType="Group";
 			side="East";
@@ -15556,7 +15909,7 @@ class Mission
 			id=1235;
 			atlOffset=-0.0039672852;
 		};
-		class Item107
+		class Item105
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15573,7 +15926,7 @@ class Mission
 			type="EF_O_Gyra_HMG_OPF";
 			atlOffset=-0.0039672852;
 		};
-		class Item108
+		class Item106
 		{
 			dataType="Group";
 			side="East";
@@ -15653,7 +16006,7 @@ class Mission
 			id=1239;
 			atlOffset=-0.0019512177;
 		};
-		class Item109
+		class Item107
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15670,7 +16023,7 @@ class Mission
 			type="O_APC_Wheeled_02_rcws_v2_F";
 			atlOffset=-0.0019512177;
 		};
-		class Item110
+		class Item108
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15687,7 +16040,7 @@ class Mission
 			type="O_APC_Wheeled_02_hmg_lxWS";
 			atlOffset=-0.00038146973;
 		};
-		class Item111
+		class Item109
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15704,7 +16057,7 @@ class Mission
 			type="O_APC_Wheeled_02_unarmed_lxWS";
 			atlOffset=-0.00049972534;
 		};
-		class Item112
+		class Item110
 		{
 			dataType="Group";
 			side="East";
@@ -15810,7 +16163,7 @@ class Mission
 			id=1250;
 			atlOffset=-0.00038146973;
 		};
-		class Item113
+		class Item111
 		{
 			dataType="Group";
 			side="East";
@@ -15889,7 +16242,7 @@ class Mission
 			id=1251;
 			atlOffset=-0.00049972534;
 		};
-		class Item114
+		class Item112
 		{
 			dataType="Layer";
 			name="Drone warehouse";
@@ -16745,7 +17098,7 @@ class Mission
 			id=1270;
 			atlOffset=1.5262947;
 		};
-		class Item115
+		class Item113
 		{
 			dataType="Layer";
 			name="Drone villa";
@@ -17017,7 +17370,7 @@ class Mission
 				{
 					dataType="Trigger";
 					position[]={27374.682,6.2635741,23390.102};
-					angle=5.8779182;
+					angle=5.8779178;
 					class Attributes
 					{
 						name="drone_villa_trigger";
@@ -17284,7 +17637,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27368.902,19.08437,23193.117};
-								angles[]={0,3.4740314,-0};
+								angles[]={0,3.4740314,0};
 							};
 							side="Empty";
 							flags=5;
@@ -17301,7 +17654,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27374.938,19.276533,23193.02};
-								angles[]={0,3.949604,-0};
+								angles[]={0,3.949604,0};
 							};
 							side="Empty";
 							flags=1;
@@ -17318,7 +17671,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27367.633,18.966293,23186.268};
-								angles[]={0,0.83160037,-0};
+								angles[]={0,0.83160037,0};
 							};
 							side="Empty";
 							flags=5;
@@ -17373,7 +17726,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={27307.059,22.15155,23256.811};
-						angles[]={0,0.75428092,-0};
+						angles[]={0,0.75428092,0};
 					};
 					side="Empty";
 					class Attributes
@@ -17421,7 +17774,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={27307.059,25.5193,23256.811};
-						angles[]={0,0.75428092,-0};
+						angles[]={0,0.75428092,0};
 					};
 					side="Empty";
 					class Attributes
@@ -17469,7 +17822,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={27319.182,22.457045,23247.773};
-						angles[]={0,2.3660395,-0};
+						angles[]={0,2.3660395,0};
 					};
 					side="Empty";
 					flags=5;
@@ -17486,7 +17839,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={27314.514,22.440166,23252.246};
-						angles[]={0,2.3660395,-0};
+						angles[]={0,2.3660395,0};
 					};
 					side="Empty";
 					flags=5;
@@ -17518,7 +17871,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={27306.645,23.353899,23259.201};
-						angles[]={0,3.9033301,-0};
+						angles[]={0,3.9033301,0};
 					};
 					side="Empty";
 					flags=5;
@@ -17534,7 +17887,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={27307.238,22.264906,23259.842};
+						position[]={27307.238,22.294996,23259.842};
 					};
 					side="Empty";
 					class Attributes
@@ -17542,7 +17895,7 @@ class Mission
 					};
 					id=1591;
 					type="WaterSpill_01_Small_New_F";
-					atlOffset=0.52933311;
+					atlOffset=0.55942345;
 				};
 				class Item23
 				{
@@ -17550,7 +17903,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={27306.68,26.660742,23261.111};
-						angles[]={0,5.4524183,-0};
+						angles[]={0,5.4524183,0};
 					};
 					side="Empty";
 					class Attributes
@@ -17566,7 +17919,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={27313.477,23.307026,23258.52};
-						angles[]={-0,2.3247881,0};
+						angles[]={0,2.3247881,0};
 					};
 					side="Empty";
 					flags=4;
@@ -17732,7 +18085,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27362.201,18.747284,23298.1};
-								angles[]={-0,5.4687681,0};
+								angles[]={0,5.4687681,0};
 							};
 							areaSize[]={4.4557114,-1,4.3203287};
 							areaIsRectangle=1;
@@ -17890,7 +18243,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27361.582,21.297804,23294.648};
-								angles[]={0,5.4666681,-0};
+								angles[]={0,5.4666681,0};
 							};
 							side="Empty";
 							class Attributes
@@ -17906,7 +18259,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27359.584,21.353361,23296.732};
-								angles[]={0,5.46667,-0};
+								angles[]={0,5.46667,0};
 							};
 							side="Empty";
 							class Attributes
@@ -17939,7 +18292,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27360.936,19.854446,23298.32};
-								angles[]={0,2.7744191,-0};
+								angles[]={0,2.7744191,0};
 							};
 							side="Empty";
 							class Attributes
@@ -17955,7 +18308,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27360.348,19.857779,23298.322};
-								angles[]={0,3.5876982,-0};
+								angles[]={0,3.5876982,0};
 							};
 							side="Empty";
 							class Attributes
@@ -17971,7 +18324,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27360.688,19.857941,23298.105};
-								angles[]={0,2.787595,-0};
+								angles[]={0,2.787595,0};
 							};
 							side="Empty";
 							class Attributes
@@ -18038,7 +18391,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={27360.783,21.502739,23298.691};
-								angles[]={-0,2.3197143,0};
+								angles[]={0,2.3197143,0};
 							};
 							side="Empty";
 							class Attributes
@@ -18050,13 +18403,13 @@ class Mission
 						};
 					};
 					id=1613;
-					atlOffset=1.3291225;
+					atlOffset=1.6389675;
 				};
 				class Item26
 				{
 					dataType="Trigger";
 					position[]={27488.141,5.4819336,23556.404};
-					angle=5.8779182;
+					angle=5.8779178;
 					class Attributes
 					{
 						name="drone_villa_trigger_2";
@@ -18125,9 +18478,9 @@ class Mission
 				};
 			};
 			id=1380;
-			atlOffset=0.57234383;
+			atlOffset=2.3065834;
 		};
-		class Item116
+		class Item114
 		{
 			dataType="Group";
 			side="West";
@@ -18180,445 +18533,7 @@ class Mission
 			id=1426;
 			atlOffset=196.828;
 		};
-		class Item117
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={30483.102,24.969254,30641.5};
-				angles[]={0,5.4576459,0};
-			};
-			id=1460;
-			type="ModuleRespawnVehicle_F";
-			atlOffset=1.177145;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ModuleRespawnVehicle_F_ForcedRespawn";
-					expression="_this setVariable ['ForcedRespawn',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="ModuleRespawnVehicle_F_Init";
-					expression="_this setVariable ['Init',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="params[""_newVic"",""_oldVic""];" \n "[_newVic, [missionNamespace, ""Harpy_vicState""]] call BIS_fnc_loadVehicle;" \n "createVehicleCrew _newVic;" \n "group _newVic setGroupId [""Harpy""];" \n "";
-						};
-					};
-				};
-				class Attribute2
-				{
-					property="ModuleRespawnVehicle_F_RespawnWhenDisabled";
-					expression="_this setVariable ['RespawnWhenDisabled',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=1;
-						};
-					};
-				};
-				class Attribute3
-				{
-					property="ModuleRespawnVehicle_F_DesertedDistance";
-					expression="_this setVariable ['DesertedDistance',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="";
-						};
-					};
-				};
-				class Attribute4
-				{
-					property="ModuleRespawnVehicle_F_PositionType";
-					expression="_this setVariable ['PositionType',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute5
-				{
-					property="ModuleRespawnVehicle_F_RespawnCount";
-					expression="_this setVariable ['RespawnCount',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="20";
-						};
-					};
-				};
-				class Attribute6
-				{
-					property="ModuleRespawnVehicle_F_Position";
-					expression="_this setVariable ['Position',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute7
-				{
-					property="ModuleRespawnVehicle_F_Wreck";
-					expression="_this setVariable ['Wreck',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute8
-				{
-					property="ModuleRespawnVehicle_F_Delay";
-					expression="_this setVariable ['Delay',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="20";
-						};
-					};
-				};
-				class Attribute9
-				{
-					property="ModuleRespawnVehicle_F_ShowNotification";
-					expression="_this setVariable ['ShowNotification',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				nAttributes=10;
-			};
-		};
-		class Item118
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={30550.184,24.443573,30685.133};
-				angles[]={0,3.1415927,0};
-			};
-			id=1464;
-			type="ModuleRespawnVehicle_F";
-			atlOffset=0.6807251;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ModuleRespawnVehicle_F_ForcedRespawn";
-					expression="_this setVariable ['ForcedRespawn',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="ModuleRespawnVehicle_F_Init";
-					expression="_this setVariable ['Init',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="params[""_newVic"",""_oldVic""];" \n "[_newVic, [missionNamespace, ""stealthHarpy_vicState""]] call BIS_fnc_loadVehicle;" \n "createVehicleCrew _newVic;" \n "group _newVic setGroupId [""Harpy (stealth)""];" \n "";
-						};
-					};
-				};
-				class Attribute2
-				{
-					property="ModuleRespawnVehicle_F_RespawnWhenDisabled";
-					expression="_this setVariable ['RespawnWhenDisabled',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=1;
-						};
-					};
-				};
-				class Attribute3
-				{
-					property="ModuleRespawnVehicle_F_DesertedDistance";
-					expression="_this setVariable ['DesertedDistance',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="";
-						};
-					};
-				};
-				class Attribute4
-				{
-					property="ModuleRespawnVehicle_F_PositionType";
-					expression="_this setVariable ['PositionType',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute5
-				{
-					property="ModuleRespawnVehicle_F_RespawnCount";
-					expression="_this setVariable ['RespawnCount',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="20";
-						};
-					};
-				};
-				class Attribute6
-				{
-					property="ModuleRespawnVehicle_F_Position";
-					expression="_this setVariable ['Position',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute7
-				{
-					property="ModuleRespawnVehicle_F_Wreck";
-					expression="_this setVariable ['Wreck',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute8
-				{
-					property="ModuleRespawnVehicle_F_Delay";
-					expression="_this setVariable ['Delay',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="20";
-						};
-					};
-				};
-				class Attribute9
-				{
-					property="ModuleRespawnVehicle_F_ShowNotification";
-					expression="_this setVariable ['ShowNotification',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				nAttributes=10;
-			};
-		};
-		class Item119
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={30544.523,23.778473,30580.008};
-				angles[]={0,3.1415927,0};
-			};
-			id=1467;
-			type="ModuleRespawnVehicle_F";
-			atlOffset=2.6702881e-05;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ModuleRespawnVehicle_F_ForcedRespawn";
-					expression="_this setVariable ['ForcedRespawn',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="ModuleRespawnVehicle_F_Init";
-					expression="_this setVariable ['Init',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="params[""_newVic"",""_oldVic""];" \n "[_newVic, [missionNamespace, ""Sentinel_vicState""]] call BIS_fnc_loadVehicle;" \n "createVehicleCrew _newVic;" \n "group _newVic setGroupId [""Sentinel""];" \n "";
-						};
-					};
-				};
-				class Attribute2
-				{
-					property="ModuleRespawnVehicle_F_RespawnWhenDisabled";
-					expression="_this setVariable ['RespawnWhenDisabled',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=1;
-						};
-					};
-				};
-				class Attribute3
-				{
-					property="ModuleRespawnVehicle_F_DesertedDistance";
-					expression="_this setVariable ['DesertedDistance',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="";
-						};
-					};
-				};
-				class Attribute4
-				{
-					property="ModuleRespawnVehicle_F_PositionType";
-					expression="_this setVariable ['PositionType',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute5
-				{
-					property="ModuleRespawnVehicle_F_RespawnCount";
-					expression="_this setVariable ['RespawnCount',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="20";
-						};
-					};
-				};
-				class Attribute6
-				{
-					property="ModuleRespawnVehicle_F_Position";
-					expression="_this setVariable ['Position',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute7
-				{
-					property="ModuleRespawnVehicle_F_Wreck";
-					expression="_this setVariable ['Wreck',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				class Attribute8
-				{
-					property="ModuleRespawnVehicle_F_Delay";
-					expression="_this setVariable ['Delay',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="20";
-						};
-					};
-				};
-				class Attribute9
-				{
-					property="ModuleRespawnVehicle_F_ShowNotification";
-					expression="_this setVariable ['ShowNotification',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="0";
-						};
-					};
-				};
-				nAttributes=10;
-			};
-		};
-		class Item120
+		class Item115
 		{
 			dataType="Group";
 			side="West";
@@ -18695,7 +18610,7 @@ class Mission
 			id=1483;
 			atlOffset=2.8610229e-05;
 		};
-		class Item121
+		class Item116
 		{
 			dataType="Group";
 			side="West";
@@ -18747,102 +18662,7 @@ class Mission
 			id=1493;
 			atlOffset=3.6239624e-05;
 		};
-		class Item122
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={30492.094,26.205154,30640.977};
-				angles[]={0,1.2781016,0};
-			};
-			side="West";
-			flags=6;
-			class Attributes
-			{
-				init="this spawn {" \n "    sleep 5;" \n "    [_this, [missionNamespace, ""Harpy_vicState""]] call BIS_fnc_saveVehicle;" \n "    group _this setGroupId [""Harpy""];" \n "};" \n "";
-				textures="DarkGreyCamo";
-				reportRemoteTargets=1;
-				reportOwnPosition=1;
-			};
-			id=1494;
-			type="EF_QAV80_MJTF_Des";
-			atlOffset=3.6239624e-05;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="VehicleCustomization";
-					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
-					class Value
-					{
-						class data
-						{
-							singleType="ARRAY";
-							class value
-							{
-								items=2;
-								class Item0
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=2;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="DarkGreyCamo";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-										};
-									};
-								};
-								class Item1
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=2;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="wing_L_joint";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=0;
-												};
-											};
-										};
-									};
-								};
-							};
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
-		class Item123
+		class Item117
 		{
 			dataType="Group";
 			side="West";
@@ -18894,102 +18714,7 @@ class Mission
 			id=1496;
 			atlOffset=2.2888184e-05;
 		};
-		class Item124
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={30552.07,26.176041,30675.951};
-				angles[]={0,3.5358713,0};
-			};
-			side="West";
-			flags=6;
-			class Attributes
-			{
-				init="this spawn {" \n "    sleep 5;" \n "    [_this, [missionNamespace, ""stealthHarpy_vicState""]] call BIS_fnc_saveVehicle;" \n "    group _this setGroupId [""Harpy (stealth)""];" \n "};" \n "";
-				textures="DarkGreyCamo";
-				reportRemoteTargets=1;
-				reportOwnPosition=1;
-			};
-			id=1497;
-			type="EF_QAV80_Stealth_MJTF_Des";
-			atlOffset=2.2888184e-05;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="VehicleCustomization";
-					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
-					class Value
-					{
-						class data
-						{
-							singleType="ARRAY";
-							class value
-							{
-								items=2;
-								class Item0
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=2;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="DarkGreyCamo";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-										};
-									};
-								};
-								class Item1
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=2;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="wing_L_joint";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=0;
-												};
-											};
-										};
-									};
-								};
-							};
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
-		class Item125
+		class Item118
 		{
 			dataType="Group";
 			side="West";
@@ -19068,102 +18793,7 @@ class Mission
 			id=1499;
 			atlOffset=209.709;
 		};
-		class Item126
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={30554.385,25.593109,30577.428};
-				angles[]={0,0.83583814,0};
-			};
-			side="West";
-			flags=2;
-			class Attributes
-			{
-				init="this spawn {" \n "    sleep 5;" \n "    [_this, [missionNamespace, ""Sentinel_vicState""]] call BIS_fnc_saveVehicle;" \n "    group _this setGroupId [""Sentinel""];" \n "};" \n "";
-				textures="DarkGreyCamo";
-				reportRemoteTargets=1;
-				reportOwnPosition=1;
-			};
-			id=1500;
-			type="B_UAV_05_F";
-			atlOffset=209.709;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="VehicleCustomization";
-					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
-					class Value
-					{
-						class data
-						{
-							singleType="ARRAY";
-							class value
-							{
-								items=2;
-								class Item0
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=2;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="DarkGreyCamo";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=1;
-												};
-											};
-										};
-									};
-								};
-								class Item1
-								{
-									class data
-									{
-										singleType="ARRAY";
-										class value
-										{
-											items=2;
-											class Item0
-											{
-												class data
-												{
-													singleType="STRING";
-													value="wing_fold_l";
-												};
-											};
-											class Item1
-											{
-												class data
-												{
-													singleType="SCALAR";
-													value=0;
-												};
-											};
-										};
-									};
-								};
-							};
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
-		class Item127
+		class Item119
 		{
 			dataType="Group";
 			side="West";
@@ -19215,7 +18845,7 @@ class Mission
 			};
 			id=1420;
 		};
-		class Item128
+		class Item120
 		{
 			dataType="Group";
 			side="East";
@@ -19323,7 +18953,7 @@ class Mission
 			id=1526;
 			atlOffset=3.2424927e-05;
 		};
-		class Item129
+		class Item121
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19340,7 +18970,7 @@ class Mission
 			type="O_MBT_02_railgun_F";
 			atlOffset=3.2424927e-05;
 		};
-		class Item130
+		class Item122
 		{
 			dataType="Group";
 			side="East";
@@ -19448,7 +19078,7 @@ class Mission
 			id=1531;
 			atlOffset=-3.8146973e-06;
 		};
-		class Item131
+		class Item123
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19465,7 +19095,7 @@ class Mission
 			type="O_MBT_04_cannon_F";
 			atlOffset=-3.8146973e-06;
 		};
-		class Item132
+		class Item124
 		{
 			dataType="Group";
 			side="East";
@@ -19573,7 +19203,7 @@ class Mission
 			id=1536;
 			atlOffset=-1.7166138e-05;
 		};
-		class Item133
+		class Item125
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19593,7 +19223,7 @@ class Mission
 			type="O_MBT_04_command_F";
 			atlOffset=-1.7166138e-05;
 		};
-		class Item134
+		class Item126
 		{
 			dataType="Group";
 			side="East";
@@ -19701,7 +19331,7 @@ class Mission
 			id=1541;
 			atlOffset=5.7220459e-06;
 		};
-		class Item135
+		class Item127
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19718,7 +19348,7 @@ class Mission
 			type="O_MBT_02_cannon_F";
 			atlOffset=5.7220459e-06;
 		};
-		class Item136
+		class Item128
 		{
 			dataType="Group";
 			side="East";
@@ -19797,7 +19427,7 @@ class Mission
 			id=1546;
 			atlOffset=0.75008774;
 		};
-		class Item137
+		class Item129
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19816,7 +19446,7 @@ class Mission
 			type="O_UAV_02_dynamicLoadout_F";
 			atlOffset=0.75008774;
 		};
-		class Item138
+		class Item130
 		{
 			dataType="Group";
 			side="East";
@@ -19895,7 +19525,7 @@ class Mission
 			id=1550;
 			atlOffset=0.56795311;
 		};
-		class Item139
+		class Item131
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19914,7 +19544,7 @@ class Mission
 			type="O_UAV_02_dynamicLoadout_F";
 			atlOffset=0.56795311;
 		};
-		class Item140
+		class Item132
 		{
 			dataType="Group";
 			side="East";
@@ -19993,7 +19623,7 @@ class Mission
 			id=1554;
 			atlOffset=0.63118362;
 		};
-		class Item141
+		class Item133
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20012,7 +19642,7 @@ class Mission
 			type="O_UAV_02_dynamicLoadout_F";
 			atlOffset=0.63118362;
 		};
-		class Item142
+		class Item134
 		{
 			dataType="Group";
 			side="East";
@@ -20089,7 +19719,7 @@ class Mission
 			};
 			id=1558;
 		};
-		class Item143
+		class Item135
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20107,16 +19737,620 @@ class Mission
 			id=1561;
 			type="O_UAV_02_dynamicLoadout_F";
 		};
+		class Item136
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={21794.635,3.0557163,22409.795};
+				angles[]={0,0.74431312,0};
+			};
+			side="East";
+			flags=2;
+			class Attributes
+			{
+				textures="Grey";
+				reportRemoteTargets=1;
+				receiveRemoteTargets=1;
+			};
+			id=1648;
+			type="EF_O_CombatBoat_HMG_OPF_T";
+			atlOffset=94.281998;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="VehicleCustomization";
+					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+					class Value
+					{
+						class data
+						{
+							singleType="ARRAY";
+							class value
+							{
+								items=2;
+								class Item0
+								{
+									class data
+									{
+										singleType="ARRAY";
+										class value
+										{
+											items=2;
+											class Item0
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Grey";
+												};
+											};
+											class Item1
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+										};
+									};
+								};
+								class Item1
+								{
+									class data
+									{
+										singleType="ARRAY";
+										class value
+										{
+											items=14;
+											class Item0
+											{
+												class data
+												{
+													singleType="STRING";
+													value="armor_front";
+												};
+											};
+											class Item1
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item2
+											{
+												class data
+												{
+													singleType="STRING";
+													value="armor_mid";
+												};
+											};
+											class Item3
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item4
+											{
+												class data
+												{
+													singleType="STRING";
+													value="armor_rear";
+												};
+											};
+											class Item5
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item6
+											{
+												class data
+												{
+													singleType="STRING";
+													value="mg2_turret_armor";
+												};
+											};
+											class Item7
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item8
+											{
+												class data
+												{
+													singleType="STRING";
+													value="mg3_turret_armor";
+												};
+											};
+											class Item9
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item10
+											{
+												class data
+												{
+													singleType="STRING";
+													value="mg4_turret_armor";
+												};
+											};
+											class Item11
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item12
+											{
+												class data
+												{
+													singleType="STRING";
+													value="mg5_turret_armor";
+												};
+											};
+											class Item13
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+										};
+									};
+								};
+							};
+						};
+					};
+				};
+				nAttributes=1;
+			};
+		};
+		class Item137
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={28149.789,2.2091434,20477.678};
+				angles[]={0,0.84784603,0};
+			};
+			side="East";
+			flags=2;
+			class Attributes
+			{
+				textures="Grey";
+				reportRemoteTargets=1;
+				receiveRemoteTargets=1;
+			};
+			id=1655;
+			type="EF_O_CombatBoat_HMG_OPF_T";
+			atlOffset=128.38;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="VehicleCustomization";
+					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+					class Value
+					{
+						class data
+						{
+							singleType="ARRAY";
+							class value
+							{
+								items=2;
+								class Item0
+								{
+									class data
+									{
+										singleType="ARRAY";
+										class value
+										{
+											items=2;
+											class Item0
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Grey";
+												};
+											};
+											class Item1
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+										};
+									};
+								};
+								class Item1
+								{
+									class data
+									{
+										singleType="ARRAY";
+										class value
+										{
+											items=14;
+											class Item0
+											{
+												class data
+												{
+													singleType="STRING";
+													value="armor_front";
+												};
+											};
+											class Item1
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item2
+											{
+												class data
+												{
+													singleType="STRING";
+													value="armor_mid";
+												};
+											};
+											class Item3
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item4
+											{
+												class data
+												{
+													singleType="STRING";
+													value="armor_rear";
+												};
+											};
+											class Item5
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item6
+											{
+												class data
+												{
+													singleType="STRING";
+													value="mg2_turret_armor";
+												};
+											};
+											class Item7
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item8
+											{
+												class data
+												{
+													singleType="STRING";
+													value="mg3_turret_armor";
+												};
+											};
+											class Item9
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item10
+											{
+												class data
+												{
+													singleType="STRING";
+													value="mg4_turret_armor";
+												};
+											};
+											class Item11
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item12
+											{
+												class data
+												{
+													singleType="STRING";
+													value="mg5_turret_armor";
+												};
+											};
+											class Item13
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+										};
+									};
+								};
+							};
+						};
+					};
+				};
+				nAttributes=1;
+			};
+		};
+		class Item138
+		{
+			dataType="Layer";
+			name="Respawn ship";
+			class Entities
+			{
+				items=5;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={27459.23,0.80759877,24445.637};
+						angles[]={6.2810211,1.6494408,6.2555742};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						disableSimulation=1;
+					};
+					id=1668;
+					type="EF_LCC_Static";
+					atlOffset=0.85100001;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="allowDamage";
+							expression="_this allowdamage _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="BOOL";
+									value=0;
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="RampFrontPosition";
+							expression="_this animateSource [""ramp_front_source"",_value,true];";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1;
+								};
+							};
+						};
+						class Attribute2
+						{
+							property="HullPosition";
+							expression="_this animateSource [""hull_source"",_value,true];";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=0;
+								};
+							};
+						};
+						class Attribute3
+						{
+							property="hideObject";
+							expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+							class Value
+							{
+								class data
+								{
+									singleType="BOOL";
+									value=1;
+								};
+							};
+						};
+						nAttributes=4;
+					};
+				};
+				class Item1
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={27464.688,0.38459232,24444.461};
+						angles[]={6.2810211,4.7645569,6.2555742};
+					};
+					side="Empty";
+					class Attributes
+					{
+						name="beach_respawn";
+						disableSimulation=1;
+					};
+					id=1676;
+					type="WaterSpill_01_Medium_Foam_F";
+					atlOffset=2.8630002;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="allowDamage";
+							expression="_this allowdamage _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="BOOL";
+									value=0;
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="hideObject";
+							expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+							class Value
+							{
+								class data
+								{
+									singleType="BOOL";
+									value=1;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+				class Item2
+				{
+					dataType="Logic";
+					class PositionInfo
+					{
+						position[]={27438.395,-0.00034470856,24452.176};
+						angles[]={0,4.8246489,0};
+					};
+					id=1677;
+					type="ModuleShowHide_F";
+					atlOffset=0.12800001;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="ModuleShowHide_F_Units";
+							expression="_this setVariable ['Units',_value,true];";
+							class Value
+							{
+								class data
+								{
+									singleType="ARRAY";
+									class value
+									{
+										items=1;
+										class Item0
+										{
+											class data
+											{
+												singleType="SCALAR";
+												value=-1676;
+											};
+										};
+									};
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="ModuleShowHide_F_State";
+							expression="_this setVariable ['State',_value,true];";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="1";
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+				class Item3
+				{
+					dataType="Trigger";
+					position[]={26738.104,22.219843,24652.113};
+					angle=0.69265139;
+					class Attributes
+					{
+						name="players_took_airport";
+						onActivation="[west, beach_respawn, ""Landing Beach""] call BIS_fnc_addRespawnPosition;" \n "LPD_respawn call BIS_fnc_removeRespawnPosition;";
+						sizeA=39.799999;
+						sizeB=67.589996;
+						sizeC=30;
+						activationBy="ANYPLAYER";
+						isRectangle=1;
+						isServerOnly=1;
+						triggerInterval=5;
+					};
+					id=1678;
+					type="EmptyDetectorAreaR250";
+					atlOffset=1.0990715;
+				};
+				class Item4
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={27447.193,-3.3765125,24420.496};
+						angles[]={6.2650795,3.2282748,6.2297306};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+					};
+					id=1679;
+					type="Land_Sea_Wall_F";
+					atlOffset=0.16990006;
+				};
+			};
+			id=1675;
+			atlOffset=-7.6583133;
+		};
 	};
 	class Connections
 	{
 		class LinkIDProvider
 		{
-			nextID=28;
+			nextID=29;
 		};
 		class Links
 		{
-			items=28;
+			items=29;
 			class Item0
 			{
 				linkID=0;
@@ -20397,17 +20631,27 @@ class Mission
 					type="Sync";
 				};
 			};
+			class Item28
+			{
+				linkID=28;
+				item0=1678;
+				item1=1677;
+				class CustomData
+				{
+					type="Sync";
+				};
+			};
 		};
 	};
 	class VehicleInVehicleLinks
 	{
 		class LinkIDProvider
 		{
-			nextID=9;
+			nextID=10;
 		};
 		class Links
 		{
-			items=9;
+			items=10;
 			class Item0
 			{
 				linkID=0;
@@ -20471,8 +20715,8 @@ class Mission
 			class Item6
 			{
 				linkID=6;
-				item0=1442;
-				item1=1441;
+				item0=1452;
+				item1=1639;
 				class CustomData
 				{
 					role=4;
@@ -20481,8 +20725,8 @@ class Mission
 			class Item7
 			{
 				linkID=7;
-				item0=1446;
-				item1=1445;
+				item0=1442;
+				item1=1441;
 				class CustomData
 				{
 					role=4;
@@ -20491,6 +20735,16 @@ class Mission
 			class Item8
 			{
 				linkID=8;
+				item0=1446;
+				item1=1445;
+				class CustomData
+				{
+					role=4;
+				};
+			};
+			class Item9
+			{
+				linkID=9;
 				item0=1094;
 				item1=1093;
 				class CustomData

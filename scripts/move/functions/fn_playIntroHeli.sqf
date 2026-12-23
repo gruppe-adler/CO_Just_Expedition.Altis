@@ -11,7 +11,7 @@ Example:
 *///////////////////////////////////////////////
 
 private _unitCaptureData = 
-    #include "data_heli_landing1.sqf"
+    #include "data_heli_landing2.sqf"
 ;
 
 private _spawnedScriptHandle = [intro_heli, _unitCaptureData] spawn BIS_fnc_unitPlay;

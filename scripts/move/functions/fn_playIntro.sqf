@@ -70,21 +70,30 @@ private _fnc_launchDrone = {
 	// turn deflectors down
 	[_part, [_animation, _animation+"_hydraulic_1", _animation+"_hydraulic_2", _animation+"_hydraulic_3"], 0] spawn BIS_fnc_carrier01AnimateDeflectors;
 
-	// set loiter waypoint after launch
-	private _altitude = 1500;
+	// set waypoints after launch
+	private _radius = 1337;
+	private _altitude = 1337;
 	switch (_drone) do
 	{
-		case intro_sentinel1: { _altitude = 2000; };
-		case intro_sentinel2: { _altitude = 2250; };
-		case intro_sentinel4: { _altitude = 2500; };
+		case intro_sentinel1: { _radius = 2000; _altitude = 5000; };
+		case intro_sentinel2: { _radius = 2250; _altitude = 5250; };
+		case intro_sentinel4: { _radius = 2500; _altitude = 5500; };
 	};
+	// 1. climbing waypoint
+	"sentinel_climb" setMarkerText "Climb to 5000m";
+	"sentinel_climb" setMarkerAlpha 1;
+	private _climbPos = getMarkerPos "sentinel_climb";
+	_climbPos set [2, _altitude];
+	private _waypoint = (group _drone) addWaypoint [_climbPos, -1];
+	_waypoint setWaypointType "MOVE";
+	_waypoint setWaypointStatements ["(getPos this select 2) > 5000", "deleteMarker 'sentinel_climb';"];	// ensure loitering altitude is reached before completing the waypoint
+	// 2. loiter waypoint
 	_drone flyInHeightASL [_altitude, _altitude, _altitude]; 
-	private _radius = _altitude;
-	private _waypoint = (group _drone) addWaypoint [getMarkerPos "sentinel_loiter_center", -1];
-	_waypoint setWaypointType "LOITER";
-	_waypoint setWaypointLoiterType "CIRCLE";
-	_waypoint setWaypointLoiterRadius _radius;
-	_waypoint setWaypointLoiterAltitude _altitude;
+	private _loiterWaypoint = (group _drone) addWaypoint [getMarkerPos "sentinel_loiter_center", -1];
+	_loiterWaypoint setWaypointType "LOITER";
+	_loiterWaypoint setWaypointLoiterType "CIRCLE";
+	_loiterWaypoint setWaypointLoiterRadius _radius;
+	_loiterWaypoint setWaypointLoiterAltitude _altitude;
 };
 
 // helper funtion to play ambient radio sound

@@ -8,7 +8,7 @@ class EditorData
 	toggles=513;
 	class ItemIDProvider
 	{
-		nextID=1718;
+		nextID=1722;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={30544.523,48.778473,30555.008};
-		dir[]={0,-0.70710683,0.70710683};
-		up[]={0,0.70710677,0.70710677};
-		aside[]={0.99999994,0,-0};
+		pos[]={30569.527,4.4073939,30415.691};
+		dir[]={0.60998881,-0.10848966,-0.78495204};
+		up[]={0.06657023,0.99409568,-0.0856646};
+		aside[]={-0.78961188,-1.0957592e-08,-0.61361015};
 	};
 };
 binarizationWanted=0;
@@ -4051,7 +4051,7 @@ class Mission
 					name="Loading dock";
 					class Entities
 					{
-						items=18;
+						items=21;
 						class Item0
 						{
 							dataType="Group";
@@ -4171,16 +4171,17 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={30523.51,0.7178359,30456.229};
+								position[]={30523.51,0.71802282,30456.229};
 								angles[]={0,5.439877,0};
 							};
 							side="Empty";
 							class Attributes
 							{
+								name="start_LCC";
 							};
 							id=182;
 							type="EF_B_LCC_MJTF_Des";
-							atlOffset=0.533144;
+							atlOffset=0.53333092;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -4192,11 +4193,24 @@ class Mission
 										class data
 										{
 											singleType="SCALAR";
-											value=1;
+											value=0;
 										};
 									};
 								};
-								nAttributes=1;
+								class Attribute1
+								{
+									property="CustomShipNumber2";
+									expression="[_this, _value, 8] spawn ef_fnc_LCCInitHullNumbers;";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=3;
+										};
+									};
+								};
+								nAttributes=2;
 							};
 						};
 						class Item2
@@ -4598,20 +4612,94 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={30577.529,3.5701866,30400.297};
-								angles[]={0,2.3050973,0};
+								position[]={30577.529,3.5703583,30400.299};
+								angles[]={0,2.3050914,0};
 							};
 							side="Empty";
 							class Attributes
 							{
+								createAsSimpleObject=1;
+								disableSimulation=1;
 							};
 							id=1680;
 							type="UK3CB_MEC_B_Forklift";
-							atlOffset=187.47684;
+							atlOffset=187.47701;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="allowDamage";
+									expression="_this allowdamage _value;";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=0;
+										};
+									};
+								};
+								nAttributes=1;
+							};
+						};
+						class Item18
+						{
+							dataType="Trigger";
+							position[]={30481.293,-0.25100708,30493.02};
+							angle=5.4181814;
+							class Attributes
+							{
+								name="close_LCC_ramp_trigger";
+								condition="{  if (_x isKindOf ""EF_LCC_Base"") exitWith { true } } forEach thislist;" \n "";
+								onActivation="private _LCCs = thislist select { _x isKindOf ""EF_LCC_Base"" };" \n "{ _x animateDoor  [""ramp_rear_source"", 0]; } forEach _LCCs;";
+								sizeA=17.782;
+								sizeB=37.952;
+								sizeC=9.7489996;
+								activationBy="ANY";
+								isRectangle=1;
+								triggerInterval=1;
+							};
+							id=1718;
+							type="EmptyDetectorAreaR50";
+							atlOffset=185.71899;
+						};
+						class Item19
+						{
+							dataType="Trigger";
+							position[]={30544.246,0.76699829,30435.963};
+							angle=5.4181814;
+							class Attributes
+							{
+								name="open_LCC_ramp_trigger";
+								onActivation="start_LCC animateDoor  [""ramp_rear_source"", 1];";
+								sizeA=7.408;
+								sizeB=15.146;
+								sizeC=5.8969998;
+								activationBy="ANYPLAYER";
+								isRectangle=1;
+								triggerInterval=1;
+							};
+							id=1720;
+							type="EmptyDetectorAreaR50";
+							atlOffset=186.737;
+						};
+						class Item20
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={30526.893,7.8800049,30454.598};
+								angles[]={0,2.2920363,0};
+							};
+							name="light_LPD_0";
+							init="[""zen_common_execute"", [{" \n "    params [""_logic"", ""_color"", ""_attenuation""];" \n "    _lightpoint = createVehicleLocal [""#lightpoint"", [0, 0, 0], [], 0, ""CAN_COLLIDE""];" \n "    _lightpoint lightAttachObject [_logic, [0, 0, 0]];" \n "    _lightpoint setLightBrightness 1;" \n "    _lightpoint setLightAmbient _color;" \n "    _lightpoint setLightColor _color;" \n "    _lightpoint setLightAttenuation _attenuation;" \n "}, [this, [1, 1, 1], [8, 75, 1, 1, 8, 12]]]] call CBA_fnc_globalEventJIP;" \n "";
+							id=1721;
+							type="Logic";
+							atlOffset=7.4376054;
 						};
 					};
 					id=187;
-					atlOffset=188.71158;
+					atlOffset=0.023308277;
 				};
 				class Item2
 				{
@@ -5465,7 +5553,7 @@ class Mission
 				};
 			};
 			id=177;
-			atlOffset=197.05728;
+			atlOffset=197.11046;
 		};
 		class Item17
 		{
@@ -20477,7 +20565,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={27459.23,0.80760115,24445.637};
+						position[]={27459.23,0.80760163,24445.637};
 						angles[]={6.2810211,1.6494408,6.2555742};
 					};
 					side="Empty";
@@ -20488,7 +20576,7 @@ class Mission
 					};
 					id=1668;
 					type="EF_LCC_Static";
-					atlOffset=0.8510024;
+					atlOffset=0.85100287;
 					class CustomAttributes
 					{
 						class Attribute0

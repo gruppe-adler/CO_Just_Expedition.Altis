@@ -41,6 +41,8 @@ BIS_fnc_establishingShot_fakeUAV = nil;		// workaround for BI bug
 ] spawn BIS_fnc_establishingShot;
 camUseNVG true;
 
+spawn MOVE_fnc_playIntroHeli;
+
 // get objects to animate
 private _carrierParts = aircraft_carrier getVariable ["bis_carrierParts", []];
 private _hull4_2 = (_carrierParts select { (_x#0) isKindOf "Land_Carrier_01_hull_04_2_F"})#0#0;
@@ -65,6 +67,7 @@ private _fnc_launchDrone = {
 	waitUntil { speed _drone > 200 };
 	west createVehicleCrew _drone;
 	(group _drone) setGroupIdGlobal [_callsign];
+	(group _drone) setCombatMode "BLUE";
 	sleep 2;
 	
 	// turn deflectors down
@@ -86,7 +89,7 @@ private _fnc_launchDrone = {
 	_climbPos set [2, _altitude];
 	private _waypoint = (group _drone) addWaypoint [_climbPos, -1];
 	_waypoint setWaypointType "MOVE";
-	_waypoint setWaypointStatements ["(getPos this select 2) > 5000", "deleteMarker 'sentinel_climb';"];	// ensure loitering altitude is reached before completing the waypoint
+	_waypoint setWaypointStatements ["(getPos this select 2) > 5000", "deleteMarker 'sentinel_climb'; (group intro_sentinel1) setCombatMode 'RED';"];	// ensure loitering altitude is reached before completing the waypoint
 	// 2. loiter waypoint
 	_drone flyInHeightASL [_altitude, _altitude, _altitude]; 
 	private _loiterWaypoint = (group _drone) addWaypoint [getMarkerPos "sentinel_loiter_center", -1];
@@ -112,3 +115,35 @@ private _fnc_playAmbientRadioSound = {
 	sleep 2; 
 	_x spawn _fnc_launchDrone; 
 } forEach _launchInfos;
+
+
+// enable video live feed for anti-radiation missiles
+{
+	// add "Fired" event handler to send HARM_live_feed_event
+	_x addEventHandler ["Fired", {
+		params ["_unit", "_weapon", "_muzzle", "_mode", "_ammo", "_magazine", "_projectile", "_gunner"];
+		diag_log format ["fn_playIntro.sqf Fired_EH: _projectile = '%1', _gunner = '%2', _magazine = '%3'", _projectile, _gunner, _magazine];
+		["HARM_live_feed_event", [_projectile, _gunner, _magazine]] call CBA_fnc_globalEvent;     // send video source and target to other machines
+		(group _x) setCombatMode 'BLUE';	// prevent firing another missle while live feed is active
+	}];
+} forEach [intro_sentinel1, intro_sentinel2, intro_sentinel4];
+// EH for HARM_live_feed_event
+["HARM_live_feed_event", {
+	params ["_projectile", "_gunner", "_magazine"];
+	["init", _projectile] call EF_fnc_liveFeedMissile;
+	_projectile addEventHandler ["Deleted", { ["close", _projectile] call EF_fnc_liveFeedMissile; }];   // terminate live feed when "Deleted"            
+
+	// enable further missiles after previous have hit
+	private _drone = vehicle _gunner;
+	if ((_drone ammoOnPylon "pylon1") + (_drone ammoOnPylon "pylon2") > 0 ) then {
+		(group _drone) setCombatMode 'RED';		// enable next shot if there are still missiles on the pylons
+	} else {
+		diag_log format ["fn_playIntro.sqf Deleted_EH: Pylons of '%1' are empty; next drone gets firing permission", _drone];
+		switch (_drone) do
+		{
+			case intro_sentinel1: { (group intro_sentinel2) setCombatMode 'RED'; };
+			case intro_sentinel2: { (group intro_sentinel4) setCombatMode 'RED'; };
+			case intro_sentinel4: { /* ignore */ };
+		};
+	};
+}] call CBA_fnc_addEventHandler;

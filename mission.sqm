@@ -5,10 +5,10 @@ class EditorData
 	angleGridStep=1.5707964;
 	scaleGridStep=1;
 	autoGroupingDist=10;
-	toggles=513;
+	toggles=1537;
 	class ItemIDProvider
 	{
-		nextID=1722;
+		nextID=1735;
 	};
 	class MarkerIDProvider
 	{
@@ -16,14 +16,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=1782;
+		nextID=1784;
 	};
 	class Camera
 	{
-		pos[]={30569.527,4.4073939,30415.691};
-		dir[]={0.60998881,-0.10848966,-0.78495204};
-		up[]={0.06657023,0.99409568,-0.0856646};
-		aside[]={-0.78961188,-1.0957592e-08,-0.61361015};
+		pos[]={28695.807,138.9234,24468.857};
+		dir[]={-0.038727831,-0.53723687,0.84254181};
+		up[]={-0.024668299,0.84343141,0.53667021};
+		aside[]={0.99894524,0,0.045916989};
 	};
 };
 binarizationWanted=0;
@@ -48,15 +48,7 @@ addons[]=
 	"A3_Weapons_F_Items",
 	"ace_medical_treatment",
 	"A3_Structures_F_Naval_Piers",
-	"EF_Marines",
 	"A3_Characters_F_Common",
-	"EF_LCC_C",
-	"EF_VanillaVehicles",
-	"A3_Drones_F_Soft_F_Gamma_UGV_01",
-	"A3_Armor_F_Beta_APC_Wheeled_01",
-	"tfar_external_intercom",
-	"ace_vehicle_damage",
-	"EF_Hunter",
 	"A3_Weapons_F_Explosives",
 	"A3_Boat_F_Boat_Armed_01",
 	"EF_CombatBoat_C",
@@ -68,6 +60,7 @@ addons[]=
 	"A3_Armor_F_Decade_MBT_02",
 	"A3_Armor_F_Tank_MBT_04",
 	"A3_Armor_F_Gamma_MBT_02",
+	"ace_vehicle_damage",
 	"A3_Static_F_AT_01",
 	"ace_javelin",
 	"A3_Static_F",
@@ -77,6 +70,8 @@ addons[]=
 	"A3_Ui_F",
 	"lambs_wp",
 	"A3_Static_F_Destroyer_Boat_Rack_01",
+	"EF_Marines",
+	"EF_LCC_C",
 	"A3_Props_F_Enoch_Military_Camps",
 	"A3_Supplies_F_Heli_Slingload",
 	"ace_rearm",
@@ -85,6 +80,8 @@ addons[]=
 	"A3_Modules_F",
 	"gm_objects_fortification",
 	"UK3CB_Factions_MEC_B",
+	"A3_Drones_F_Soft_F_Gamma_UGV_01",
+	"EF_Hunter",
 	"A3_Weapons_F_Ammoboxes",
 	"ace_dragging",
 	"A3_Modules_F_Multiplayer",
@@ -92,6 +89,7 @@ addons[]=
 	"A3_Props_F_Enoch_Military_Decontamination",
 	"CUP_CAMisc",
 	"EF_LPD_C",
+	"EF_VanillaVehicles",
 	"A3_Static_F_Jets_SAM_System_01",
 	"A3_Drones_F_Air_F_Gamma_UAV_01",
 	"A3_Characters_F_Exp",
@@ -143,6 +141,7 @@ addons[]=
 	"A3_Air_F_Heli_Heli_Transport_04",
 	"UK3CB_Factions_Vehicles_Taru",
 	"A3_Armor_F_Beta_APC_Tracked_02",
+	"tfar_external_intercom",
 	"vehicles_1_F_lxWS_APC_Tracked_02",
 	"ace_compat_ws_realisticnames",
 	"A3_Armor_F_Beta_APC_Wheeled_02",
@@ -168,7 +167,8 @@ addons[]=
 	"ace_sitting",
 	"A3_Props_F_Orange_Civilian_Constructions",
 	"A3_Drones_F_Air_F_Gamma_UAV_02",
-	"A3_Modules_F_ObjectModifiers"
+	"A3_Modules_F_ObjectModifiers",
+	"A3_Armor_F_Beta_APC_Wheeled_01"
 };
 class AddonsMetaData
 {
@@ -281,433 +281,433 @@ class AddonsMetaData
 		};
 		class Item15
 		{
-			className="EF_Marines";
-			name="Expeditionary Forces - Marines";
-			author="Tiny Gecko Studios";
-			url="https://www.arma3.com";
-		};
-		class Item16
-		{
-			className="EF_LCC_C";
-			name="Expeditionary Forces - Landing Craft Catamaran (Encoding)";
-			author="Tiny Gecko Studios";
-			url="https://www.arma3.com";
-		};
-		class Item17
-		{
-			className="EF_VanillaVehicles";
-			name="Expeditionary Forces - Vanilla Vehicles Compatibility";
-			author="Tiny Gecko Studios";
-			url="https://www.arma3.com";
-		};
-		class Item18
-		{
-			className="A3_Armor_F_Beta";
-			name="Arma 3 Beta - Armored Land Vehicles";
-			author="Bohemia Interactive";
-			url="https://www.arma3.com";
-		};
-		class Item19
-		{
-			className="tfar_external_intercom";
-			name="TFAR - Intercom Phone";
-			author="Task Force Arrowhead Radio Team";
-		};
-		class Item20
-		{
-			className="ace_vehicle_damage";
-			name="ACE3 - Vehicle Damage";
-			author="ACE-Team";
-			url="https://ace3.acemod.org/";
-		};
-		class Item21
-		{
-			className="EF_Hunter";
-			name="Expeditionary Forces - Hunter MRAP";
-			author="Tiny Gecko Studios";
-			url="https://www.arma3.com";
-		};
-		class Item22
-		{
 			className="A3_Boat_F";
 			name="Arma 3 Alpha - Boats and Submersibles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item23
+		class Item16
 		{
 			className="EF_CombatBoat_C";
 			name="Expeditionary Forces - Combat Boat (Encoding)";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item24
+		class Item17
 		{
 			className="A3_Structures_F_Wrecks";
 			name="Arma 3 - Vehicle Wrecks";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item25
+		class Item18
 		{
 			className="A3_Structures_F_Enoch";
 			name="Arma 3 Contact Platform - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item26
+		class Item19
 		{
 			className="A3_Props_F_Exp";
 			name="Arma 3 Apex - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item27
+		class Item20
 		{
 			className="CUP_Misc3_Config";
 			name="CUP_Misc3_Config";
 		};
-		class Item28
+		class Item21
 		{
 			className="CUP_Misc_e_Config";
 			name="CUP_Misc_e_Config";
 		};
-		class Item29
+		class Item22
 		{
 			className="A3_Armor_F_Decade";
 			name="CFGPATCHES_A3_Armor_F_Decade";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item30
+		class Item23
 		{
 			className="A3_Armor_F_Tank";
 			name="Arma 3 Tank - Armored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item31
+		class Item24
 		{
 			className="A3_Armor_F_Gamma";
 			name="Arma 3 - Armored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item32
+		class Item25
+		{
+			className="ace_vehicle_damage";
+			name="ACE3 - Vehicle Damage";
+			author="ACE-Team";
+			url="https://ace3.acemod.org/";
+		};
+		class Item26
 		{
 			className="A3_Static_F";
 			name="Arma 3 Alpha - Turrets";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item33
+		class Item27
 		{
 			className="ace_javelin";
 			name="ACE3 - Javelin";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item34
+		class Item28
 		{
 			className="A3_Static_F_Jets";
 			name="Arma 3 Jets - Turrets";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item35
+		class Item29
 		{
 			className="A3_Structures_F_Mil";
 			name="Arma 3 - Military Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item36
+		class Item30
 		{
 			className="A3_Ui_F";
 			name="Arma 3 - User Interface";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item37
+		class Item31
 		{
 			className="lambs_wp";
 			name="LAMBS Danger WP";
 			author="LAMBS Danger Dev Team";
 		};
-		class Item38
+		class Item32
 		{
 			className="A3_Static_F_Destroyer";
 			name="Arma 3 Destroyer - Turrets";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item39
+		class Item33
+		{
+			className="EF_Marines";
+			name="Expeditionary Forces - Marines";
+			author="Tiny Gecko Studios";
+			url="https://www.arma3.com";
+		};
+		class Item34
+		{
+			className="EF_LCC_C";
+			name="Expeditionary Forces - Landing Craft Catamaran (Encoding)";
+			author="Tiny Gecko Studios";
+			url="https://www.arma3.com";
+		};
+		class Item35
 		{
 			className="A3_Props_F_Enoch";
 			name="Arma 3 Contact Platform - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item40
+		class Item36
 		{
 			className="A3_Supplies_F_Heli";
 			name="Arma 3 Helicopters - Ammoboxes and Supplies";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item41
+		class Item37
 		{
 			className="ace_rearm";
 			name="ACE3 - Rearm";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item42
+		class Item38
 		{
 			className="ace_cargo";
 			name="ACE3 - Cargo";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item43
+		class Item39
 		{
 			className="ace_refuel";
 			name="ACE3 - Refuel";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item44
+		class Item40
 		{
 			className="A3_Modules_F";
 			name="Arma 3 Alpha - Scripted Modules";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item45
+		class Item41
 		{
 			className="gm_objects_fortification";
 			name="gm_objects_fortification";
 			author="Global Mobilization";
 			url="global-mobilization.com";
 		};
-		class Item46
+		class Item42
 		{
 			className="UK3CB_Factions_MEC";
 			name="3CB Factions - MEC";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item47
+		class Item43
+		{
+			className="EF_Hunter";
+			name="Expeditionary Forces - Hunter MRAP";
+			author="Tiny Gecko Studios";
+			url="https://www.arma3.com";
+		};
+		class Item44
 		{
 			className="ace_dragging";
 			name="ACE3 - Dragging";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item48
+		class Item45
 		{
 			className="A3_Props_F_Destroyer";
 			name="Arma 3 Destroyer - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item49
+		class Item46
 		{
 			className="CUP_CAMisc";
 			name="CUP_CAMisc";
 		};
-		class Item50
+		class Item47
 		{
 			className="EF_LPD_C";
 			name="Expeditionary Forces - Landing Platform Dock (Encoding)";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item51
+		class Item48
+		{
+			className="EF_VanillaVehicles";
+			name="Expeditionary Forces - Vanilla Vehicles Compatibility";
+			author="Tiny Gecko Studios";
+			url="https://www.arma3.com";
+		};
+		class Item49
 		{
 			className="A3_Characters_F_Exp";
 			name="Arma 3 Apex - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item52
+		class Item50
 		{
 			className="A3_Soft_F_Exp";
 			name="Arma 3 Apex - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item53
+		class Item51
 		{
 			className="A3_Boat_F_Jets";
 			name="Arma 3 Jets - Boats and Submersibles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item54
+		class Item52
 		{
 			className="EF_QAV80_C";
 			name="Expeditionary Forces - QAV-80 (Encoding)";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item55
+		class Item53
 		{
 			className="A3_Air_F_Jets";
 			name="Arma 3 Jets - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item56
+		class Item54
 		{
 			className="A3_Structures_F_Heli";
 			name="Arma 3 Helicopters - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item57
+		class Item55
 		{
 			className="A3_Air_F_Exp";
 			name="Arma 3 Apex - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item58
+		class Item56
 		{
 			className="A3_Boat_F_Destroyer";
 			name="Arma 3 Jets - Boats and Submersibles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item59
+		class Item57
 		{
 			className="A3_Soft_F_EPC";
 			name="Arma 3 Win Episode - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item60
+		class Item58
 		{
 			className="Blastcore_MainCore";
 			name="Blastcore_MainCore";
 		};
-		class Item61
+		class Item59
 		{
 			className="ace_nouniformrestrictions";
 			name="ACE3 - No Uniform Restrictions";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item62
+		class Item60
 		{
 			className="EF_UH80";
 			name="Expeditionary Forces - UH80";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item63
+		class Item61
 		{
 			className="A3_Modules_F_EPB";
 			name="Arma 3 Adapt Episode - Scripted Modules";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item64
+		class Item62
 		{
 			className="A3_Ui_F_Orange";
 			name="Arma 3 Orange - User Interface";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item65
+		class Item63
 		{
 			className="crowsEW_editormodules";
 			name="Crow's EW - Editor Modules";
 			author="Crowdedlight";
 		};
-		class Item66
+		class Item64
 		{
 			className="ace_logistics_wirecutter";
 			name="ACE3 - Logistics Wire Cutter";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item67
+		class Item65
 		{
 			className="A3_Static_F_Sams";
 			name="Arma 3 Sams - Turrets";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item68
+		class Item66
 		{
 			className="EF_AAF";
 			name="Expeditionary Forces - Altis Armed Forces";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item69
+		class Item67
 		{
 			className="EF_Gyra_C";
 			name="Expeditionary Forces - Gyra (Encoding)";
 			author="Tiny Gecko Studios";
 			url="https://www.arma3.com";
 		};
-		class Item70
+		class Item68
 		{
 			className="A3_Structures_F_EPA";
 			name="Arma 3 Survive Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item71
+		class Item69
 		{
 			className="A3_Signs_F";
 			name="Arma 3 - Signs";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item72
+		class Item70
 		{
 			className="A3_Structures_F_EPC";
 			name="Arma 3 Win Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item73
+		class Item71
 		{
 			className="A3_Structures_F_Ind";
 			name="Arma 3 - Industrial Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item74
+		class Item72
 		{
 			className="A3_Boat_F_Beta";
 			name="Arma 3 Beta - Boats and Submersibles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item75
+		class Item73
 		{
 			className="A3_Characters_F_Orange";
 			name="Arma 3 Orange - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item76
+		class Item74
 		{
 			className="A3_Air_F_Heli";
 			name="Arma 3 Helicopters - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item77
+		class Item75
 		{
 			className="UK3CB_Factions_Vehicles_Taru";
 			name="3CB Factions - Vehicles";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
+		};
+		class Item76
+		{
+			className="A3_Armor_F_Beta";
+			name="Arma 3 Beta - Armored Land Vehicles";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item77
+		{
+			className="tfar_external_intercom";
+			name="TFAR - Intercom Phone";
+			author="Task Force Arrowhead Radio Team";
 		};
 		class Item78
 		{
@@ -949,7 +949,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=139;
+		items=142;
 		class Item0
 		{
 			dataType="Logic";
@@ -1179,138 +1179,6 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={28181.295,0.0014388562,24199.973};
-						angles[]={0,3.9964724,0};
-					};
-					side="West";
-					flags=2;
-					class Attributes
-					{
-						name="lcc1D";
-					};
-					id=38;
-					type="EF_B_Marine_BoatCrew_Des";
-					atlOffset=41.64444;
-				};
-				class Item1
-				{
-					dataType="Waypoint";
-					loiterAltitude=-3.4028235e+38;
-					position[]={27473.438,0,24188.369};
-					class Effects
-					{
-					};
-					showWP="NEVER";
-					id=42;
-					type="Move";
-					atlOffset=0.91743892;
-				};
-			};
-			class Attributes
-			{
-			};
-			class CrewLinks
-			{
-				class LinkIDProvider
-				{
-					nextID=1;
-				};
-				class Links
-				{
-					items=1;
-					class Item0
-					{
-						linkID=0;
-						item0=38;
-						item1=37;
-						class CustomData
-						{
-							role=1;
-						};
-					};
-				};
-			};
-			id=36;
-			atlOffset=22.537441;
-		};
-		class Item4
-		{
-			dataType="Group";
-			side="West";
-			class Entities
-			{
-				items=2;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28063.701,0.0014388561,24390.287};
-						angles[]={0,4.2879424,0};
-					};
-					side="West";
-					flags=2;
-					class Attributes
-					{
-						name="lcc2D";
-					};
-					id=41;
-					type="EF_B_Marine_BoatCrew_Des";
-					atlOffset=31.918953;
-				};
-				class Item1
-				{
-					dataType="Waypoint";
-					loiterAltitude=-3.4028235e+38;
-					position[]={27708.979,1.8650513,23781.266};
-					class Effects
-					{
-					};
-					showWP="NEVER";
-					id=43;
-					type="Move";
-					atlOffset=1.9042602;
-				};
-			};
-			class Attributes
-			{
-			};
-			class CrewLinks
-			{
-				class LinkIDProvider
-				{
-					nextID=1;
-				};
-				class Links
-				{
-					items=1;
-					class Item0
-					{
-						linkID=0;
-						item0=41;
-						item1=40;
-						class CustomData
-						{
-							role=1;
-						};
-					};
-				};
-			};
-			id=39;
-			atlOffset=47.252209;
-		};
-		class Item5
-		{
-			dataType="Group";
-			side="West";
-			class Entities
-			{
-				items=2;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
 						position[]={28053.078,0.0014388412,24409.203};
 						angles[]={0,4.2879424,0};
 					};
@@ -1320,7 +1188,7 @@ class Mission
 					};
 					id=81;
 					type="B_UAV_AI";
-					atlOffset=46.897163;
+					atlOffset=102.0155;
 				};
 				class Item1
 				{
@@ -1337,7 +1205,7 @@ class Mission
 					};
 					id=82;
 					type="B_UAV_AI";
-					atlOffset=46.897163;
+					atlOffset=102.0155;
 				};
 			};
 			class Attributes
@@ -1376,726 +1244,9 @@ class Mission
 				};
 			};
 			id=79;
-			atlOffset=46.897163;
+			atlOffset=102.0155;
 		};
-		class Item6
-		{
-			dataType="Layer";
-			name="LCC w. tanks";
-			class Entities
-			{
-				items=2;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28227.158,1.7210288,24199.109};
-						angles[]={0,4.2879424,0};
-					};
-					side="West";
-					flags=2;
-					class Attributes
-					{
-						name="lcc2";
-					};
-					id=40;
-					type="EF_B_LCC_MJTF_Des";
-					atlOffset=47.252209;
-				};
-				class Item1
-				{
-					dataType="Layer";
-					name="Layer 2";
-					state=1;
-					class Entities
-					{
-						items=5;
-						class Item0
-						{
-							dataType="Group";
-							side="West";
-							class Entities
-							{
-								items=3;
-								class Item0
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={27764.285,4.6965241,24641.295};
-										angles[]={0,4.2879424,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=66;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=49.3741;
-								};
-								class Item1
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={27764.455,7.2981129,24640.498};
-										angles[]={0,4.2879424,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=67;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=49.3741;
-								};
-								class Item2
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={27764.455,7.2981129,24640.498};
-										angles[]={0,4.2879424,0};
-									};
-									side="West";
-									flags=2;
-									class Attributes
-									{
-									};
-									id=68;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=49.3741;
-								};
-							};
-							class Attributes
-							{
-							};
-							class CrewLinks
-							{
-								class LinkIDProvider
-								{
-									nextID=3;
-								};
-								class Links
-								{
-									items=3;
-									class Item0
-									{
-										linkID=0;
-										item0=66;
-										item1=65;
-										class CustomData
-										{
-											role=1;
-										};
-									};
-									class Item1
-									{
-										linkID=1;
-										item0=67;
-										item1=65;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0};
-										};
-									};
-									class Item2
-									{
-										linkID=2;
-										item0=68;
-										item1=65;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0,0};
-										};
-									};
-								};
-							};
-							id=64;
-							atlOffset=185.97;
-						};
-						class Item1
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={28232.041,3.9780865,24201.293};
-								angles[]={0,4.2879424,0};
-							};
-							side="West";
-							flags=2;
-							class Attributes
-							{
-							};
-							id=65;
-							type="EF_B_MBT_01_TUSK_MJTF_Des";
-							atlOffset=49.3741;
-						};
-						class Item2
-						{
-							dataType="Group";
-							side="West";
-							class Entities
-							{
-								items=3;
-								class Item0
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={27793.285,3.9589391,24657.025};
-										angles[]={0,4.2879424,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=76;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=48.033241;
-								};
-								class Item1
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={27793.711,6.6409979,24656.781};
-										angles[]={0,4.2879424,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=77;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=48.033241;
-								};
-								class Item2
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={27793.711,6.6409979,24656.781};
-										angles[]={0,4.2879424,0};
-									};
-									side="West";
-									flags=2;
-									class Attributes
-									{
-									};
-									id=78;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=48.033241;
-								};
-							};
-							class Attributes
-							{
-							};
-							class CrewLinks
-							{
-								class LinkIDProvider
-								{
-									nextID=3;
-								};
-								class Links
-								{
-									items=3;
-									class Item0
-									{
-										linkID=0;
-										item0=76;
-										item1=75;
-										class CustomData
-										{
-											role=1;
-										};
-									};
-									class Item1
-									{
-										linkID=1;
-										item0=77;
-										item1=75;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0};
-										};
-									};
-									class Item2
-									{
-										linkID=2;
-										item0=78;
-										item1=75;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0,0};
-										};
-									};
-								};
-							};
-							id=74;
-							atlOffset=185.97;
-						};
-						class Item3
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={28224.029,3.9780865,24197.672};
-								angles[]={0,4.2879424,0};
-							};
-							side="West";
-							flags=2;
-							class Attributes
-							{
-							};
-							id=75;
-							type="EF_B_MBT_01_TUSK_MJTF_Des";
-							atlOffset=48.033241;
-						};
-						class Item4
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={28218.422,3.3802564,24194.697};
-								angles[]={0,4.2879424,0};
-							};
-							side="West";
-							flags=2;
-							class Attributes
-							{
-								reportOwnPosition=1;
-							};
-							id=80;
-							type="B_UGV_01_rcws_F";
-							atlOffset=46.897163;
-						};
-					};
-					id=84;
-					atlOffset=-13.749893;
-				};
-			};
-			id=83;
-			atlOffset=-39.705372;
-		};
-		class Item7
-		{
-			dataType="Layer";
-			name="LCC w. APCs";
-			class Entities
-			{
-				items=2;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28053.66,1.7210288,24482.688};
-						angles[]={0,3.9964724,0};
-					};
-					side="West";
-					flags=2;
-					class Attributes
-					{
-						name="lcc1";
-					};
-					id=37;
-					type="EF_B_LCC_MJTF_Des";
-					atlOffset=22.537441;
-				};
-				class Item1
-				{
-					dataType="Layer";
-					name="Layer 4";
-					state=1;
-					class Entities
-					{
-						items=6;
-						class Item0
-						{
-							dataType="Group";
-							side="West";
-							class Entities
-							{
-								items=3;
-								class Item0
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28253.123,4.2797065,23938.59};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=46;
-									type="B_crew_F";
-									atlOffset=23.609699;
-								};
-								class Item1
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28252.844,6.3099165,23940.09};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=47;
-									type="B_crew_F";
-									atlOffset=23.609699;
-								};
-								class Item2
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28252.844,6.3099165,23940.09};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									flags=2;
-									class Attributes
-									{
-									};
-									id=48;
-									type="B_crew_F";
-									atlOffset=23.609699;
-								};
-							};
-							class Attributes
-							{
-							};
-							class CrewLinks
-							{
-								class LinkIDProvider
-								{
-									nextID=3;
-								};
-								class Links
-								{
-									items=3;
-									class Item0
-									{
-										linkID=0;
-										item0=46;
-										item1=45;
-										class CustomData
-										{
-											role=1;
-										};
-									};
-									class Item1
-									{
-										linkID=1;
-										item0=47;
-										item1=45;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0};
-										};
-									};
-									class Item2
-									{
-										linkID=2;
-										item0=48;
-										item1=45;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0,0};
-										};
-									};
-								};
-							};
-							id=44;
-							atlOffset=185.97;
-						};
-						class Item1
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={28051.709,3.9170513,24481.002};
-								angles[]={0,3.9964724,0};
-							};
-							side="West";
-							flags=2;
-							class Attributes
-							{
-							};
-							id=45;
-							type="B_APC_Wheeled_01_cannon_F";
-							atlOffset=23.609699;
-						};
-						class Item2
-						{
-							dataType="Group";
-							side="West";
-							class Entities
-							{
-								items=3;
-								class Item0
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28227.715,9.6851664,23919.922};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=51;
-									type="B_crew_F";
-									atlOffset=24.538572;
-								};
-								class Item1
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28226.738,11.744031,23921.041};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=52;
-									type="B_crew_F";
-									atlOffset=24.538572;
-								};
-								class Item2
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28226.738,11.744031,23921.041};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									flags=2;
-									class Attributes
-									{
-									};
-									id=53;
-									type="B_crew_F";
-									atlOffset=24.538572;
-								};
-							};
-							class Attributes
-							{
-							};
-							class CrewLinks
-							{
-								class LinkIDProvider
-								{
-									nextID=3;
-								};
-								class Links
-								{
-									items=3;
-									class Item0
-									{
-										linkID=0;
-										item0=51;
-										item1=50;
-										class CustomData
-										{
-											role=1;
-										};
-									};
-									class Item1
-									{
-										linkID=1;
-										item0=52;
-										item1=50;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0};
-										};
-									};
-									class Item2
-									{
-										linkID=2;
-										item0=53;
-										item1=50;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0,0};
-										};
-									};
-								};
-							};
-							id=49;
-							atlOffset=185.97;
-						};
-						class Item3
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={28057.584,3.9170513,24486.111};
-								angles[]={0,3.9964724,0};
-							};
-							side="West";
-							flags=2;
-							class Attributes
-							{
-							};
-							id=50;
-							type="B_APC_Wheeled_01_cannon_F";
-							atlOffset=24.538572;
-						};
-						class Item4
-						{
-							dataType="Group";
-							side="West";
-							class Entities
-							{
-								items=3;
-								class Item0
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28246.391,3.4553287,23938.527};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=61;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=23.078262;
-								};
-								class Item1
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28245.455,6.5751724,23940.092};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									class Attributes
-									{
-									};
-									id=62;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=23.078262;
-								};
-								class Item2
-								{
-									dataType="Object";
-									class PositionInfo
-									{
-										position[]={28245.455,6.5751724,23940.092};
-										angles[]={0,3.9964724,0};
-									};
-									side="West";
-									flags=2;
-									class Attributes
-									{
-									};
-									id=63;
-									type="EF_B_Marine_Crew_Des";
-									atlOffset=23.078262;
-								};
-							};
-							class Attributes
-							{
-							};
-							class CrewLinks
-							{
-								class LinkIDProvider
-								{
-									nextID=3;
-								};
-								class Links
-								{
-									items=3;
-									class Item0
-									{
-										linkID=0;
-										item0=61;
-										item1=60;
-										class CustomData
-										{
-											role=1;
-										};
-									};
-									class Item1
-									{
-										linkID=1;
-										item0=62;
-										item1=60;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={0};
-										};
-									};
-									class Item2
-									{
-										linkID=2;
-										item0=63;
-										item1=60;
-										class CustomData
-										{
-											role=2;
-											turretPath[]={1};
-										};
-									};
-								};
-							};
-							id=59;
-							atlOffset=185.97;
-						};
-						class Item5
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={28045.889,4.924705,24475.932};
-								angles[]={0,3.9964724,0};
-							};
-							side="West";
-							flags=2;
-							class Attributes
-							{
-								reportRemoteTargets=1;
-								receiveRemoteTargets=1;
-							};
-							id=60;
-							type="EF_B_MRAP_01_LAAD_MJTF_Des";
-							atlOffset=23.078262;
-						};
-					};
-					id=86;
-					atlOffset=-49.125961;
-				};
-			};
-			id=85;
-			atlOffset=-18.968796;
-		};
-		class Item8
+		class Item4
 		{
 			dataType="Layer";
 			name="Naval mines";
@@ -2462,7 +1613,7 @@ class Mission
 			id=87;
 			atlOffset=8.2256145;
 		};
-		class Item9
+		class Item5
 		{
 			dataType="Layer";
 			name="Bank debris";
@@ -2686,7 +1837,7 @@ class Mission
 			id=103;
 			atlOffset=-0.15286827;
 		};
-		class Item10
+		class Item6
 		{
 			dataType="Group";
 			side="East";
@@ -2739,7 +1890,7 @@ class Mission
 			id=110;
 			atlOffset=2.4369507;
 		};
-		class Item11
+		class Item7
 		{
 			dataType="Group";
 			side="East";
@@ -2792,91 +1943,7 @@ class Mission
 			id=114;
 			atlOffset=2.4370465;
 		};
-		class Item12
-		{
-			dataType="Group";
-			side="West";
-			class Entities
-			{
-				items=2;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={28191.02,0.0014388561,24387.373};
-						angles[]={0,4.1638842,0};
-					};
-					side="West";
-					flags=2;
-					class Attributes
-					{
-						name="lcc3D";
-					};
-					id=140;
-					type="EF_B_Marine_BoatCrew_Des";
-					atlOffset=57.074238;
-				};
-				class Item1
-				{
-					dataType="Waypoint";
-					loiterAltitude=-3.4028235e+38;
-					position[]={27570.994,0,23970.887};
-					class Effects
-					{
-					};
-					showWP="NEVER";
-					id=141;
-					type="Move";
-					atlOffset=0.034780275;
-				};
-			};
-			class Attributes
-			{
-			};
-			class CrewLinks
-			{
-				class LinkIDProvider
-				{
-					nextID=1;
-				};
-				class Links
-				{
-					items=1;
-					class Item0
-					{
-						linkID=0;
-						item0=140;
-						item1=139;
-						class CustomData
-						{
-							role=1;
-						};
-					};
-				};
-			};
-			id=138;
-			atlOffset=57.074005;
-		};
-		class Item13
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={28191.02,1.7207961,24387.322};
-				angles[]={0,4.1638842,0};
-			};
-			side="West";
-			flags=2;
-			class Attributes
-			{
-				name="lcc3";
-			};
-			id=139;
-			type="EF_B_LCC_MJTF_Des";
-			atlOffset=57.074005;
-		};
-		class Item14
+		class Item8
 		{
 			dataType="Layer";
 			name="hidden";
@@ -3607,7 +2674,7 @@ class Mission
 			id=143;
 			atlOffset=-16.662048;
 		};
-		class Item15
+		class Item9
 		{
 			dataType="Layer";
 			name="Bay tower";
@@ -3637,14 +2704,15 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={27328.414,36.435123,24356.012};
-						angles[]={0,0.50305605,0};
+						position[]={27328.414,36.435081,24356.012};
+						angles[]={0,0.50305623,0};
 					};
 					side="West";
 					flags=2;
 					class Attributes
 					{
 						init="[this] joinSilent (createGroup east);";
+						name="tower_CIWS";
 						textures="Sand";
 						reportRemoteTargets=1;
 						receiveRemoteTargets=1;
@@ -3653,7 +2721,7 @@ class Mission
 					};
 					id=978;
 					type="B_AAA_System_01_F";
-					atlOffset=2.5199718;
+					atlOffset=2.5199299;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -3990,9 +3058,9 @@ class Mission
 				};
 			};
 			id=155;
-			atlOffset=-1.3736353;
+			atlOffset=-1.3736367;
 		};
-		class Item16
+		class Item10
 		{
 			dataType="Layer";
 			name="LPD";
@@ -4618,7 +3686,6 @@ class Mission
 							side="Empty";
 							class Attributes
 							{
-								createAsSimpleObject=1;
 								disableSimulation=1;
 							};
 							id=1680;
@@ -4646,7 +3713,7 @@ class Mission
 						{
 							dataType="Trigger";
 							position[]={30481.293,-0.25100708,30493.02};
-							angle=5.4181814;
+							angle=5.41818;
 							class Attributes
 							{
 								name="close_LCC_ramp_trigger";
@@ -4657,7 +3724,9 @@ class Mission
 								sizeC=9.7489996;
 								activationBy="ANY";
 								isRectangle=1;
+								isServerOnly=1;
 								triggerInterval=1;
+								effectMusic="LeadTrack02_F_Jets";
 							};
 							id=1718;
 							type="EmptyDetectorAreaR50";
@@ -4667,7 +3736,7 @@ class Mission
 						{
 							dataType="Trigger";
 							position[]={30544.246,0.76699829,30435.963};
-							angle=5.4181814;
+							angle=5.41818;
 							class Attributes
 							{
 								name="open_LCC_ramp_trigger";
@@ -5555,7 +4624,7 @@ class Mission
 			id=177;
 			atlOffset=197.11046;
 		};
-		class Item17
+		class Item11
 		{
 			dataType="Group";
 			side="West";
@@ -5607,7 +4676,7 @@ class Mission
 			id=217;
 			atlOffset=0.00034999847;
 		};
-		class Item18
+		class Item12
 		{
 			dataType="Group";
 			side="West";
@@ -5696,7 +4765,7 @@ class Mission
 			id=236;
 			atlOffset=36.043583;
 		};
-		class Item19
+		class Item13
 		{
 			dataType="Object";
 			class PositionInfo
@@ -5714,7 +4783,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=36.043583;
 		};
-		class Item20
+		class Item14
 		{
 			dataType="Group";
 			side="West";
@@ -5763,7 +4832,7 @@ class Mission
 			};
 			id=240;
 		};
-		class Item21
+		class Item15
 		{
 			dataType="Object";
 			class PositionInfo
@@ -5778,18 +4847,18 @@ class Mission
 			id=241;
 			type="B_T_Quadbike_01_F";
 		};
-		class Item22
+		class Item16
 		{
 			dataType="Logic";
 			class PositionInfo
 			{
-				position[]={27471.613,8.7512674,23955.307};
-				angles[]={0.15605427,0,6.1598153};
+				position[]={27525.395,6.1990232,23928.998};
+				angles[]={0.086450629,0,6.0489016};
 			};
 			id=272;
 			type="ModuleLightning_F";
 		};
-		class Item23
+		class Item17
 		{
 			dataType="Trigger";
 			position[]={27628.605,3.9736693,24508.855};
@@ -5807,7 +4876,7 @@ class Mission
 			type="EmptyDetectorAreaR50";
 			atlOffset=11.666254;
 		};
-		class Item24
+		class Item18
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -5901,7 +4970,7 @@ class Mission
 				nAttributes=6;
 			};
 		};
-		class Item25
+		class Item19
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -5942,7 +5011,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item26
+		class Item20
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -5969,7 +5038,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item27
+		class Item21
 		{
 			dataType="Layer";
 			name="Carrier";
@@ -7752,7 +6821,7 @@ class Mission
 			id=312;
 			atlOffset=198.34187;
 		};
-		class Item28
+		class Item22
 		{
 			dataType="Group";
 			side="West";
@@ -7804,11 +6873,10 @@ class Mission
 			id=314;
 			atlOffset=195.0679;
 		};
-		class Item29
+		class Item23
 		{
 			dataType="Layer";
 			name="Destroyer";
-			state=1;
 			class Entities
 			{
 				items=2;
@@ -8417,7 +7485,7 @@ class Mission
 			id=317;
 			atlOffset=195.84177;
 		};
-		class Item30
+		class Item24
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -8446,7 +7514,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item31
+		class Item25
 		{
 			dataType="Group";
 			side="East";
@@ -8498,7 +7566,7 @@ class Mission
 			id=346;
 			atlOffset=-0.00012588501;
 		};
-		class Item32
+		class Item26
 		{
 			dataType="Object";
 			class PositionInfo
@@ -8515,7 +7583,7 @@ class Mission
 			type="O_Truck_03_ammo_F";
 			atlOffset=-0.00012588501;
 		};
-		class Item33
+		class Item27
 		{
 			dataType="Group";
 			side="East";
@@ -8567,7 +7635,7 @@ class Mission
 			id=349;
 			atlOffset=-1.335144e-05;
 		};
-		class Item34
+		class Item28
 		{
 			dataType="Object";
 			class PositionInfo
@@ -8584,7 +7652,7 @@ class Mission
 			type="O_Truck_03_fuel_F";
 			atlOffset=-1.335144e-05;
 		};
-		class Item35
+		class Item29
 		{
 			dataType="Group";
 			side="East";
@@ -8636,7 +7704,7 @@ class Mission
 			id=352;
 			atlOffset=5.7220459e-06;
 		};
-		class Item36
+		class Item30
 		{
 			dataType="Object";
 			class PositionInfo
@@ -8653,7 +7721,7 @@ class Mission
 			type="O_Truck_03_transport_F";
 			atlOffset=5.7220459e-06;
 		};
-		class Item37
+		class Item31
 		{
 			dataType="Group";
 			side="East";
@@ -8705,7 +7773,7 @@ class Mission
 			id=355;
 			atlOffset=-2.0980835e-05;
 		};
-		class Item38
+		class Item32
 		{
 			dataType="Object";
 			class PositionInfo
@@ -8722,7 +7790,7 @@ class Mission
 			type="O_Truck_03_covered_F";
 			atlOffset=-2.0980835e-05;
 		};
-		class Item39
+		class Item33
 		{
 			dataType="Group";
 			side="West";
@@ -8813,7 +7881,7 @@ class Mission
 			id=358;
 			atlOffset=45.141891;
 		};
-		class Item40
+		class Item34
 		{
 			dataType="Object";
 			class PositionInfo
@@ -8831,7 +7899,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=45.141891;
 		};
-		class Item41
+		class Item35
 		{
 			dataType="Group";
 			side="West";
@@ -8922,7 +7990,7 @@ class Mission
 			id=363;
 			atlOffset=37.296562;
 		};
-		class Item42
+		class Item36
 		{
 			dataType="Object";
 			class PositionInfo
@@ -8940,7 +8008,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=37.296562;
 		};
-		class Item43
+		class Item37
 		{
 			dataType="Group";
 			side="West";
@@ -9031,7 +8099,7 @@ class Mission
 			id=368;
 			atlOffset=33.543957;
 		};
-		class Item44
+		class Item38
 		{
 			dataType="Object";
 			class PositionInfo
@@ -9049,7 +8117,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=33.543957;
 		};
-		class Item45
+		class Item39
 		{
 			dataType="Group";
 			side="West";
@@ -9140,7 +8208,7 @@ class Mission
 			id=373;
 			atlOffset=32.097961;
 		};
-		class Item46
+		class Item40
 		{
 			dataType="Object";
 			class PositionInfo
@@ -9158,7 +8226,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=32.097961;
 		};
-		class Item47
+		class Item41
 		{
 			dataType="Group";
 			side="West";
@@ -9250,7 +8318,7 @@ class Mission
 			id=390;
 			atlOffset=48.635513;
 		};
-		class Item48
+		class Item42
 		{
 			dataType="Object";
 			class PositionInfo
@@ -9269,7 +8337,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=48.635513;
 		};
-		class Item49
+		class Item43
 		{
 			dataType="Group";
 			side="West";
@@ -9360,7 +8428,7 @@ class Mission
 			id=395;
 			atlOffset=37.296345;
 		};
-		class Item50
+		class Item44
 		{
 			dataType="Object";
 			class PositionInfo
@@ -9379,7 +8447,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=37.296345;
 		};
-		class Item51
+		class Item45
 		{
 			dataType="Group";
 			side="West";
@@ -9471,7 +8539,7 @@ class Mission
 			id=400;
 			atlOffset=33.54385;
 		};
-		class Item52
+		class Item46
 		{
 			dataType="Object";
 			class PositionInfo
@@ -9490,7 +8558,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=33.54385;
 		};
-		class Item53
+		class Item47
 		{
 			dataType="Group";
 			side="West";
@@ -9581,7 +8649,7 @@ class Mission
 			id=405;
 			atlOffset=32.082813;
 		};
-		class Item54
+		class Item48
 		{
 			dataType="Object";
 			class PositionInfo
@@ -9600,7 +8668,7 @@ class Mission
 			type="B_UAV_01_F";
 			atlOffset=32.082813;
 		};
-		class Item55
+		class Item49
 		{
 			dataType="Group";
 			side="West";
@@ -9630,7 +8698,7 @@ class Mission
 			id=418;
 			atlOffset=7.6293945e-06;
 		};
-		class Item56
+		class Item50
 		{
 			dataType="Group";
 			side="West";
@@ -9660,7 +8728,7 @@ class Mission
 			id=420;
 			atlOffset=-5.0544739e-05;
 		};
-		class Item57
+		class Item51
 		{
 			dataType="Group";
 			side="West";
@@ -9688,7 +8756,7 @@ class Mission
 			};
 			id=422;
 		};
-		class Item58
+		class Item52
 		{
 			dataType="Group";
 			side="West";
@@ -9718,7 +8786,7 @@ class Mission
 			id=424;
 			atlOffset=-9.5367432e-07;
 		};
-		class Item59
+		class Item53
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -9787,7 +8855,7 @@ class Mission
 				nAttributes=4;
 			};
 		};
-		class Item60
+		class Item54
 		{
 			dataType="Trigger";
 			position[]={30547.02,23.789001,30594.061};
@@ -9805,7 +8873,7 @@ class Mission
 			type="EmptyDetectorArea10x10";
 			atlOffset=0.010555267;
 		};
-		class Item61
+		class Item55
 		{
 			dataType="Group";
 			side="West";
@@ -10000,7 +9068,7 @@ class Mission
 			id=442;
 			atlOffset=217.743;
 		};
-		class Item62
+		class Item56
 		{
 			dataType="Object";
 			class PositionInfo
@@ -10019,7 +9087,7 @@ class Mission
 			type="EF_B_Heli_Transport_01_MJTF_Des";
 			atlOffset=217.743;
 		};
-		class Item63
+		class Item57
 		{
 			dataType="Layer";
 			name="map cover";
@@ -10080,7 +9148,7 @@ class Mission
 			id=465;
 			atlOffset=-10.56302;
 		};
-		class Item64
+		class Item58
 		{
 			dataType="Layer";
 			name="civ ambience";
@@ -10146,7 +9214,7 @@ class Mission
 			id=466;
 			atlOffset=0.62100029;
 		};
-		class Item65
+		class Item59
 		{
 			dataType="Layer";
 			name="Seamine markers";
@@ -10254,7 +9322,7 @@ class Mission
 			id=973;
 			atlOffset=5.1239367;
 		};
-		class Item66
+		class Item60
 		{
 			dataType="Group";
 			side="West";
@@ -10267,12 +9335,13 @@ class Mission
 					class PositionInfo
 					{
 						position[]={28237.695,26.300659,23896.162};
-						angles[]={0,0.50305605,0};
+						angles[]={0,0.50305623,0};
 					};
 					side="West";
 					flags=2;
 					class Attributes
 					{
+						name="tower_CIWSG";
 					};
 					id=979;
 					type="B_UAV_AI";
@@ -10305,9 +9374,9 @@ class Mission
 				};
 			};
 			id=977;
-			atlOffset=2.5199718;
+			atlOffset=2.5199299;
 		};
-		class Item67
+		class Item61
 		{
 			dataType="Layer";
 			name="Molos airfield";
@@ -11228,7 +10297,7 @@ class Mission
 			id=980;
 			atlOffset=-3.5613079;
 		};
-		class Item68
+		class Item62
 		{
 			dataType="Layer";
 			name="Skiptro radar";
@@ -11374,7 +10443,7 @@ class Mission
 			id=985;
 			atlOffset=-0.036445618;
 		};
-		class Item69
+		class Item63
 		{
 			dataType="Group";
 			side="East";
@@ -11427,7 +10496,7 @@ class Mission
 			id=986;
 			atlOffset=-0.014144897;
 		};
-		class Item70
+		class Item64
 		{
 			dataType="Group";
 			side="East";
@@ -11480,7 +10549,7 @@ class Mission
 			id=989;
 			atlOffset=-0.012863159;
 		};
-		class Item71
+		class Item65
 		{
 			dataType="Object";
 			class PositionInfo
@@ -11500,7 +10569,7 @@ class Mission
 			type="O_SAM_System_04_F";
 			atlOffset=-0.012863159;
 		};
-		class Item72
+		class Item66
 		{
 			dataType="Group";
 			side="East";
@@ -11553,7 +10622,7 @@ class Mission
 			id=993;
 			atlOffset=-0.00014877319;
 		};
-		class Item73
+		class Item67
 		{
 			dataType="Marker";
 			position[]={25271.875,84.864998,21823.18};
@@ -11564,7 +10633,7 @@ class Mission
 			id=1012;
 			atlOffset=0.00044250488;
 		};
-		class Item74
+		class Item68
 		{
 			dataType="Group";
 			side="East";
@@ -11644,7 +10713,7 @@ class Mission
 			id=1013;
 			atlOffset=9.1552734e-05;
 		};
-		class Item75
+		class Item69
 		{
 			dataType="Object";
 			class PositionInfo
@@ -11663,7 +10732,7 @@ class Mission
 			type="EF_O_Gyra_Antiair_OPF";
 			atlOffset=9.1552734e-05;
 		};
-		class Item76
+		class Item70
 		{
 			dataType="Group";
 			side="East";
@@ -11743,7 +10812,7 @@ class Mission
 			id=1026;
 			atlOffset=5.531311e-05;
 		};
-		class Item77
+		class Item71
 		{
 			dataType="Object";
 			class PositionInfo
@@ -11760,7 +10829,7 @@ class Mission
 			type="EF_O_Gyra_Mortar_OPF";
 			atlOffset=5.531311e-05;
 		};
-		class Item78
+		class Item72
 		{
 			dataType="Group";
 			side="East";
@@ -11840,7 +10909,7 @@ class Mission
 			id=1030;
 			atlOffset=3.8146973e-06;
 		};
-		class Item79
+		class Item73
 		{
 			dataType="Object";
 			class PositionInfo
@@ -11857,7 +10926,7 @@ class Mission
 			type="EF_O_Gyra_Armed_OPF";
 			atlOffset=3.8146973e-06;
 		};
-		class Item80
+		class Item74
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -11871,7 +10940,7 @@ class Mission
 			type="lambs_wp_TaskArtilleryRegister";
 			atlOffset=-1.9073486e-06;
 		};
-		class Item81
+		class Item75
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -11939,7 +11008,7 @@ class Mission
 				nAttributes=4;
 			};
 		};
-		class Item82
+		class Item76
 		{
 			dataType="Group";
 			side="East";
@@ -12304,7 +11373,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item83
+		class Item77
 		{
 			dataType="Object";
 			class PositionInfo
@@ -12491,7 +11560,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item84
+		class Item78
 		{
 			dataType="Group";
 			side="East";
@@ -12856,7 +11925,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item85
+		class Item79
 		{
 			dataType="Object";
 			class PositionInfo
@@ -13043,7 +12112,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item86
+		class Item80
 		{
 			dataType="Group";
 			side="West";
@@ -13122,7 +12191,7 @@ class Mission
 			id=1067;
 			atlOffset=32.457443;
 		};
-		class Item87
+		class Item81
 		{
 			dataType="Object";
 			class PositionInfo
@@ -13142,7 +12211,7 @@ class Mission
 			type="B_T_UAV_03_dynamicLoadout_F";
 			atlOffset=32.457443;
 		};
-		class Item88
+		class Item82
 		{
 			dataType="Object";
 			class PositionInfo
@@ -13175,7 +12244,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item89
+		class Item83
 		{
 			dataType="Layer";
 			name="Cape Strigla";
@@ -15250,7 +14319,7 @@ class Mission
 			id=1101;
 			atlOffset=10.051208;
 		};
-		class Item90
+		class Item84
 		{
 			dataType="Layer";
 			name="Polimista";
@@ -15279,7 +14348,7 @@ class Mission
 			id=1141;
 			atlOffset=0.8993597;
 		};
-		class Item91
+		class Item85
 		{
 			dataType="Layer";
 			name="Pefkas Bay";
@@ -15522,7 +14591,7 @@ class Mission
 			id=1185;
 			atlOffset=0.018671989;
 		};
-		class Item92
+		class Item86
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15539,7 +14608,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_medevac_F";
 			atlOffset=-9.5367432e-06;
 		};
-		class Item93
+		class Item87
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15556,7 +14625,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_covered_F";
 			atlOffset=7.4386597e-05;
 		};
-		class Item94
+		class Item88
 		{
 			dataType="Group";
 			side="East";
@@ -15664,7 +14733,7 @@ class Mission
 			id=1206;
 			atlOffset=41.032646;
 		};
-		class Item95
+		class Item89
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15682,7 +14751,7 @@ class Mission
 			type="O_Heli_Transport_04_F";
 			atlOffset=41.032646;
 		};
-		class Item96
+		class Item90
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15699,7 +14768,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_ammo_F";
 			atlOffset=-0.00013542175;
 		};
-		class Item97
+		class Item91
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15716,7 +14785,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_box_F";
 			atlOffset=3.0517578e-05;
 		};
-		class Item98
+		class Item92
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15733,7 +14802,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_fuel_F";
 			atlOffset=4.0054321e-05;
 		};
-		class Item99
+		class Item93
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15750,7 +14819,7 @@ class Mission
 			type="Land_Pod_Heli_Transport_04_repair_F";
 			atlOffset=7.2479248e-05;
 		};
-		class Item100
+		class Item94
 		{
 			dataType="Group";
 			side="East";
@@ -15858,7 +14927,7 @@ class Mission
 			id=1225;
 			atlOffset=-5.3405762e-05;
 		};
-		class Item101
+		class Item95
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15875,7 +14944,7 @@ class Mission
 			type="O_APC_Tracked_02_cannon_F";
 			atlOffset=-5.3405762e-05;
 		};
-		class Item102
+		class Item96
 		{
 			dataType="Object";
 			class PositionInfo
@@ -15892,7 +14961,7 @@ class Mission
 			type="O_APC_Tracked_02_30mm_lxWS";
 			atlOffset=7.6293945e-06;
 		};
-		class Item103
+		class Item97
 		{
 			dataType="Group";
 			side="East";
@@ -15998,7 +15067,7 @@ class Mission
 			id=1234;
 			atlOffset=7.6293945e-06;
 		};
-		class Item104
+		class Item98
 		{
 			dataType="Group";
 			side="East";
@@ -16078,7 +15147,7 @@ class Mission
 			id=1235;
 			atlOffset=-0.0039672852;
 		};
-		class Item105
+		class Item99
 		{
 			dataType="Object";
 			class PositionInfo
@@ -16095,7 +15164,7 @@ class Mission
 			type="EF_O_Gyra_HMG_OPF";
 			atlOffset=-0.0039672852;
 		};
-		class Item106
+		class Item100
 		{
 			dataType="Group";
 			side="East";
@@ -16175,7 +15244,7 @@ class Mission
 			id=1239;
 			atlOffset=-0.0019512177;
 		};
-		class Item107
+		class Item101
 		{
 			dataType="Object";
 			class PositionInfo
@@ -16192,7 +15261,7 @@ class Mission
 			type="O_APC_Wheeled_02_rcws_v2_F";
 			atlOffset=-0.0019512177;
 		};
-		class Item108
+		class Item102
 		{
 			dataType="Object";
 			class PositionInfo
@@ -16209,7 +15278,7 @@ class Mission
 			type="O_APC_Wheeled_02_hmg_lxWS";
 			atlOffset=-0.00038146973;
 		};
-		class Item109
+		class Item103
 		{
 			dataType="Object";
 			class PositionInfo
@@ -16226,7 +15295,7 @@ class Mission
 			type="O_APC_Wheeled_02_unarmed_lxWS";
 			atlOffset=-0.00049972534;
 		};
-		class Item110
+		class Item104
 		{
 			dataType="Group";
 			side="East";
@@ -16332,7 +15401,7 @@ class Mission
 			id=1250;
 			atlOffset=-0.00038146973;
 		};
-		class Item111
+		class Item105
 		{
 			dataType="Group";
 			side="East";
@@ -16411,7 +15480,7 @@ class Mission
 			id=1251;
 			atlOffset=-0.00049972534;
 		};
-		class Item112
+		class Item106
 		{
 			dataType="Layer";
 			name="Drone warehouse";
@@ -17392,7 +16461,7 @@ class Mission
 			id=1270;
 			atlOffset=0.92531013;
 		};
-		class Item113
+		class Item107
 		{
 			dataType="Layer";
 			name="Drone villa";
@@ -18916,7 +17985,7 @@ class Mission
 			id=1380;
 			atlOffset=1.8137779;
 		};
-		class Item114
+		class Item108
 		{
 			dataType="Group";
 			side="West";
@@ -18969,7 +18038,7 @@ class Mission
 			id=1426;
 			atlOffset=196.828;
 		};
-		class Item115
+		class Item109
 		{
 			dataType="Group";
 			side="West";
@@ -19046,7 +18115,7 @@ class Mission
 			id=1483;
 			atlOffset=2.8610229e-05;
 		};
-		class Item116
+		class Item110
 		{
 			dataType="Group";
 			side="West";
@@ -19098,7 +18167,7 @@ class Mission
 			id=1493;
 			atlOffset=3.6239624e-05;
 		};
-		class Item117
+		class Item111
 		{
 			dataType="Group";
 			side="West";
@@ -19150,7 +18219,7 @@ class Mission
 			id=1496;
 			atlOffset=2.2888184e-05;
 		};
-		class Item118
+		class Item112
 		{
 			dataType="Group";
 			side="West";
@@ -19229,7 +18298,7 @@ class Mission
 			id=1499;
 			atlOffset=209.709;
 		};
-		class Item119
+		class Item113
 		{
 			dataType="Group";
 			side="West";
@@ -19281,7 +18350,7 @@ class Mission
 			};
 			id=1420;
 		};
-		class Item120
+		class Item114
 		{
 			dataType="Group";
 			side="East";
@@ -19389,7 +18458,7 @@ class Mission
 			id=1526;
 			atlOffset=3.2424927e-05;
 		};
-		class Item121
+		class Item115
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19406,7 +18475,7 @@ class Mission
 			type="O_MBT_02_railgun_F";
 			atlOffset=3.2424927e-05;
 		};
-		class Item122
+		class Item116
 		{
 			dataType="Group";
 			side="East";
@@ -19514,7 +18583,7 @@ class Mission
 			id=1531;
 			atlOffset=-3.8146973e-06;
 		};
-		class Item123
+		class Item117
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19531,7 +18600,7 @@ class Mission
 			type="O_MBT_04_cannon_F";
 			atlOffset=-3.8146973e-06;
 		};
-		class Item124
+		class Item118
 		{
 			dataType="Group";
 			side="East";
@@ -19639,7 +18708,7 @@ class Mission
 			id=1536;
 			atlOffset=-1.7166138e-05;
 		};
-		class Item125
+		class Item119
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19659,7 +18728,7 @@ class Mission
 			type="O_MBT_04_command_F";
 			atlOffset=-1.7166138e-05;
 		};
-		class Item126
+		class Item120
 		{
 			dataType="Group";
 			side="East";
@@ -19767,7 +18836,7 @@ class Mission
 			id=1541;
 			atlOffset=5.7220459e-06;
 		};
-		class Item127
+		class Item121
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19784,7 +18853,7 @@ class Mission
 			type="O_MBT_02_cannon_F";
 			atlOffset=5.7220459e-06;
 		};
-		class Item128
+		class Item122
 		{
 			dataType="Group";
 			side="East";
@@ -19863,7 +18932,7 @@ class Mission
 			id=1546;
 			atlOffset=0.75008774;
 		};
-		class Item129
+		class Item123
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19882,7 +18951,7 @@ class Mission
 			type="O_UAV_02_dynamicLoadout_F";
 			atlOffset=0.75008774;
 		};
-		class Item130
+		class Item124
 		{
 			dataType="Group";
 			side="East";
@@ -19961,7 +19030,7 @@ class Mission
 			id=1550;
 			atlOffset=0.56795311;
 		};
-		class Item131
+		class Item125
 		{
 			dataType="Object";
 			class PositionInfo
@@ -19980,7 +19049,7 @@ class Mission
 			type="O_UAV_02_dynamicLoadout_F";
 			atlOffset=0.56795311;
 		};
-		class Item132
+		class Item126
 		{
 			dataType="Group";
 			side="East";
@@ -20059,7 +19128,7 @@ class Mission
 			id=1554;
 			atlOffset=0.63118362;
 		};
-		class Item133
+		class Item127
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20078,7 +19147,7 @@ class Mission
 			type="O_UAV_02_dynamicLoadout_F";
 			atlOffset=0.63118362;
 		};
-		class Item134
+		class Item128
 		{
 			dataType="Group";
 			side="East";
@@ -20155,7 +19224,7 @@ class Mission
 			};
 			id=1558;
 		};
-		class Item135
+		class Item129
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20173,7 +19242,7 @@ class Mission
 			id=1561;
 			type="O_UAV_02_dynamicLoadout_F";
 		};
-		class Item136
+		class Item130
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20363,7 +19432,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item137
+		class Item131
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20553,19 +19622,19 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item138
+		class Item132
 		{
 			dataType="Layer";
 			name="Respawn ship";
 			class Entities
 			{
-				items=5;
+				items=6;
 				class Item0
 				{
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={27459.23,0.80760163,24445.637};
+						position[]={27459.23,0.8076027,24445.637};
 						angles[]={6.2810211,1.6494408,6.2555742};
 					};
 					side="Empty";
@@ -20576,7 +19645,7 @@ class Mission
 					};
 					id=1668;
 					type="EF_LCC_Static";
-					atlOffset=0.85100287;
+					atlOffset=0.85100394;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -20773,25 +19842,1580 @@ class Mission
 					type="Land_Sea_Wall_F";
 					atlOffset=0.1699003;
 				};
+				class Item5
+				{
+					dataType="Logic";
+					class PositionInfo
+					{
+						position[]={28762.789,-0.68367767,24634.91};
+						angles[]={0,4.8246489,0};
+					};
+					id=1731;
+					type="ModuleShowHide_F";
+					atlOffset=102.514;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="ModuleShowHide_F_Units";
+							expression="_this setVariable ['Units',_value,true];";
+							class Value
+							{
+								class data
+								{
+									singleType="ARRAY";
+									class value
+									{
+										items=1;
+										class Item0
+										{
+											class data
+											{
+												singleType="SCALAR";
+												value=-1731;
+											};
+										};
+									};
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="ModuleShowHide_F_State";
+							expression="_this setVariable ['State',_value,true];";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="1";
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
 			};
 			id=1675;
-			atlOffset=-7.6583128;
+			atlOffset=19.843159;
+		};
+		class Item133
+		{
+			dataType="Trigger";
+			position[]={30436.203,-0.61300659,30546.547};
+			angle=2.3071508;
+			class Attributes
+			{
+				name="intro_music_trigger";
+				condition="this && !(isEngineOn intro_heli)";
+				sizeA=81.864998;
+				sizeB=71.403999;
+				sizeC=9.3870001;
+				activationBy="ANYPLAYER";
+				isRectangle=1;
+				isServerOnly=1;
+				triggerInterval=3;
+				effectMusic="LeadTrack02_F_Jets";
+			};
+			id=1722;
+			type="EmptyDetectorAreaR250";
+			atlOffset=185.35699;
+		};
+		class Item134
+		{
+			dataType="Trigger";
+			position[]={30446.121,0,27896.967};
+			class Attributes
+			{
+				name="teleport_LCC_trigger";
+				condition="this && (getMusicPlayedTime > 128);";
+				onActivation="tower_CIWS setDamage 1;" \n "" \n "private _LCCs = thislist select { _x isKindOf ""EF_LCC_Base"" };" \n "" \n "_LCCs spawn {" \n "    private _fadeOutDuration = 3;" \n "    [""BlackScreen_LCC_teleport"", true, _fadeOutDuration] call BIS_fnc_blackOut;" \n "    _fadeOutDuration fadeSound 0;" \n "    sleep _fadeOutDuration;" \n "    " \n "    { " \n "        _x setVehiclePosition [ getMarkerPos ""LCC_teleport"", [], 100, ""NONE""]; " \n "        _x setDir (markerDir ""LCC_teleport"");" \n "    } forEach _this;" \n "" \n "    private _fadeInDuration = 5;" \n "    [""BlackScreen_LCC_teleport"", true, _fadeInDuration] call BIS_fnc_blackIn;" \n "    _fadeInDuration fadeSound 1;" \n "};" \n "";
+				sizeA=1546.79;
+				sizeB=1999.853;
+				sizeC=9.7489996;
+				activationBy="ANYPLAYER";
+				type="SWITCH";
+				isRectangle=1;
+				isServerOnly=1;
+				triggerInterval=1;
+			};
+			id=1723;
+			type="EmptyDetectorAreaR50";
+			atlOffset=185.97;
+		};
+		class Item135
+		{
+			dataType="Marker";
+			position[]={28850.998,21.468,24716.508};
+			name="LCC_teleport";
+			type="mil_pickup";
+			colorName="ColorWEST";
+			alpha=0;
+			angle=238.35999;
+			id=1724;
+			atlOffset=133.76204;
+		};
+		class Item136
+		{
+			dataType="Trigger";
+			position[]={28037.814,0.76378441,24242.424};
+			angle=2.5042331;
+			class Attributes
+			{
+				name="lightning_trigger";
+				condition="this && getMusicPlayedTime > 48;";
+				sizeA=485.72501;
+				sizeB=383.66101;
+				sizeC=10;
+				activationBy="ANYPLAYER";
+				isRectangle=1;
+				isServerOnly=1;
+			};
+			id=1725;
+			type="EmptyDetectorAreaR50";
+			atlOffset=28.052999;
+		};
+		class Item137
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=3;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28181.295,0.0014388562,24199.973};
+						angles[]={0,3.9964724,0};
+					};
+					side="West";
+					flags=2;
+					class Attributes
+					{
+						name="lcc1D";
+					};
+					id=38;
+					type="EF_B_Marine_BoatCrew_Des";
+					atlOffset=41.64444;
+				};
+				class Item1
+				{
+					dataType="Waypoint";
+					loiterAltitude=-3.4028235e+38;
+					position[]={28690.137,2.4170914,24665.6};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+					id=1726;
+					type="Hold";
+					atlOffset=95.698006;
+					class AttachedTo
+					{
+						id=37;
+						offset[]={0,0.5,0};
+					};
+				};
+				class Item2
+				{
+					dataType="Waypoint";
+					loiterAltitude=-3.4028235e+38;
+					position[]={27473.438,0,24188.369};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+					id=42;
+					type="Move";
+					atlOffset=0.91743892;
+				};
+			};
+			class Attributes
+			{
+			};
+			class CrewLinks
+			{
+				class LinkIDProvider
+				{
+					nextID=1;
+				};
+				class Links
+				{
+					items=1;
+					class Item0
+					{
+						linkID=0;
+						item0=38;
+						item1=37;
+						class CustomData
+						{
+							role=1;
+						};
+					};
+				};
+			};
+			id=36;
+			atlOffset=95.198006;
+		};
+		class Item138
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=3;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28063.701,0.0014388561,24390.287};
+						angles[]={0,4.2879424,0};
+					};
+					side="West";
+					flags=2;
+					class Attributes
+					{
+						name="lcc2D";
+					};
+					id=41;
+					type="EF_B_Marine_BoatCrew_Des";
+					atlOffset=31.918953;
+				};
+				class Item1
+				{
+					dataType="Waypoint";
+					loiterAltitude=-3.4028235e+38;
+					position[]={28765.633,0.4542923,24570.57};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+					id=1728;
+					type="Hold";
+					atlOffset=101.41511;
+					class AttachedTo
+					{
+						id=40;
+						offset[]={0,0.5,0};
+					};
+				};
+				class Item2
+				{
+					dataType="Waypoint";
+					loiterAltitude=-3.4028235e+38;
+					position[]={27708.979,1.8650513,23781.266};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+					id=43;
+					type="Move";
+					atlOffset=1.9042602;
+				};
+			};
+			class Attributes
+			{
+			};
+			class CrewLinks
+			{
+				class LinkIDProvider
+				{
+					nextID=1;
+				};
+				class Links
+				{
+					items=1;
+					class Item0
+					{
+						linkID=0;
+						item0=41;
+						item1=40;
+						class CustomData
+						{
+							role=1;
+						};
+					};
+				};
+			};
+			id=39;
+			atlOffset=100.91511;
+		};
+		class Item139
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=3;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28191.02,0.0014388561,24387.373};
+						angles[]={0,4.1638842,0};
+					};
+					side="West";
+					flags=2;
+					class Attributes
+					{
+						name="lcc3D";
+					};
+					id=140;
+					type="EF_B_Marine_BoatCrew_Des";
+					atlOffset=57.074238;
+				};
+				class Item1
+				{
+					dataType="Waypoint";
+					loiterAltitude=-3.4028235e+38;
+					position[]={28727.881,0.64732361,24618.982};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+					id=1727;
+					type="Hold";
+					atlOffset=100.772;
+					class AttachedTo
+					{
+						id=139;
+						offset[]={0,0.5,0};
+					};
+				};
+				class Item2
+				{
+					dataType="Waypoint";
+					loiterAltitude=-3.4028235e+38;
+					position[]={27570.994,0,23970.887};
+					class Effects
+					{
+					};
+					showWP="NEVER";
+					id=141;
+					type="Move";
+					atlOffset=0.034780275;
+				};
+			};
+			class Attributes
+			{
+			};
+			class CrewLinks
+			{
+				class LinkIDProvider
+				{
+					nextID=1;
+				};
+				class Links
+				{
+					items=1;
+					class Item0
+					{
+						linkID=0;
+						item0=140;
+						item1=139;
+						class CustomData
+						{
+							role=1;
+						};
+					};
+				};
+			};
+			id=138;
+			atlOffset=100.272;
+		};
+		class Item140
+		{
+			dataType="Layer";
+			name="LCCs";
+			class Entities
+			{
+				items=3;
+				class Item0
+				{
+					dataType="Layer";
+					name="LCC w. tanks";
+					class Entities
+					{
+						items=2;
+						class Item0
+						{
+							dataType="Layer";
+							name="Layer 2";
+							state=1;
+							class Entities
+							{
+								items=5;
+								class Item0
+								{
+									dataType="Group";
+									side="West";
+									class Entities
+									{
+										items=3;
+										class Item0
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={27764.285,4.6965241,24641.295};
+												angles[]={0,4.2879424,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=66;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=102.39005;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item1
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={27764.455,7.2981129,24640.498};
+												angles[]={0,4.2879424,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=67;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=102.39005;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item2
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={27764.455,7.2981129,24640.498};
+												angles[]={0,4.2879424,0};
+											};
+											side="West";
+											flags=2;
+											class Attributes
+											{
+											};
+											id=68;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=102.39005;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+									};
+									class Attributes
+									{
+									};
+									class CrewLinks
+									{
+										class LinkIDProvider
+										{
+											nextID=3;
+										};
+										class Links
+										{
+											items=3;
+											class Item0
+											{
+												linkID=0;
+												item0=66;
+												item1=65;
+												class CustomData
+												{
+													role=1;
+												};
+											};
+											class Item1
+											{
+												linkID=1;
+												item0=67;
+												item1=65;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0};
+												};
+											};
+											class Item2
+											{
+												linkID=2;
+												item0=68;
+												item1=65;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0,0};
+												};
+											};
+										};
+									};
+									id=64;
+									atlOffset=185.97;
+								};
+								class Item1
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={28770.516,3.9323788,24572.754};
+										angles[]={0,4.2879424,0};
+									};
+									side="West";
+									flags=2;
+									class Attributes
+									{
+									};
+									id=65;
+									type="EF_B_MBT_01_TUSK_MJTF_Des";
+									atlOffset=102.39005;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="hideObject";
+											expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+											class Value
+											{
+												class data
+												{
+													singleType="BOOL";
+													value=1;
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+								class Item2
+								{
+									dataType="Group";
+									side="West";
+									class Entities
+									{
+										items=3;
+										class Item0
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={27793.285,3.9589391,24657.025};
+												angles[]={0,4.2879424,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=76;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=102.07976;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item1
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={27793.711,6.6409979,24656.781};
+												angles[]={0,4.2879424,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=77;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=102.07976;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item2
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={27793.711,6.6409979,24656.781};
+												angles[]={0,4.2879424,0};
+											};
+											side="West";
+											flags=2;
+											class Attributes
+											{
+											};
+											id=78;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=102.07976;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+									};
+									class Attributes
+									{
+									};
+									class CrewLinks
+									{
+										class LinkIDProvider
+										{
+											nextID=3;
+										};
+										class Links
+										{
+											items=3;
+											class Item0
+											{
+												linkID=0;
+												item0=76;
+												item1=75;
+												class CustomData
+												{
+													role=1;
+												};
+											};
+											class Item1
+											{
+												linkID=1;
+												item0=77;
+												item1=75;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0};
+												};
+											};
+											class Item2
+											{
+												linkID=2;
+												item0=78;
+												item1=75;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0,0};
+												};
+											};
+										};
+									};
+									id=74;
+									atlOffset=185.97;
+								};
+								class Item3
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={28762.504,3.9323788,24569.133};
+										angles[]={0,4.2879424,0};
+									};
+									side="West";
+									flags=2;
+									class Attributes
+									{
+									};
+									id=75;
+									type="EF_B_MBT_01_TUSK_MJTF_Des";
+									atlOffset=102.07976;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="hideObject";
+											expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+											class Value
+											{
+												class data
+												{
+													singleType="BOOL";
+													value=1;
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+								class Item4
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={28756.896,3.3345487,24566.158};
+										angles[]={0,4.2879424,0};
+									};
+									side="West";
+									flags=2;
+									class Attributes
+									{
+										reportOwnPosition=1;
+									};
+									id=80;
+									type="B_UGV_01_rcws_F";
+									atlOffset=102.0155;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="hideObject";
+											expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+											class Value
+											{
+												class data
+												{
+													singleType="BOOL";
+													value=1;
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+							};
+							id=84;
+							atlOffset=-11.999554;
+						};
+						class Item1
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={28765.633,1.6753211,24570.57};
+								angles[]={0,4.2879424,0};
+							};
+							side="West";
+							flags=2;
+							class Attributes
+							{
+								name="lcc2";
+							};
+							id=40;
+							type="EF_B_LCC_MJTF_Des";
+							atlOffset=100.91511;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="hideObject";
+									expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=1;
+							};
+						};
+					};
+					id=83;
+					atlOffset=-69.561035;
+				};
+				class Item1
+				{
+					dataType="Layer";
+					name="LCC w. APCs";
+					class Entities
+					{
+						items=2;
+						class Item0
+						{
+							dataType="Layer";
+							name="Layer 4";
+							state=1;
+							class Entities
+							{
+								items=6;
+								class Item0
+								{
+									dataType="Group";
+									side="West";
+									class Entities
+									{
+										items=3;
+										class Item0
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28253.123,4.2797065,23938.59};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=46;
+											type="B_crew_F";
+											atlOffset=96.410675;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item1
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28252.844,6.3099165,23940.09};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=47;
+											type="B_crew_F";
+											atlOffset=96.410675;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item2
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28252.844,6.3099165,23940.09};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											flags=2;
+											class Attributes
+											{
+											};
+											id=48;
+											type="B_crew_F";
+											atlOffset=96.410675;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+									};
+									class Attributes
+									{
+									};
+									class CrewLinks
+									{
+										class LinkIDProvider
+										{
+											nextID=3;
+										};
+										class Links
+										{
+											items=3;
+											class Item0
+											{
+												linkID=0;
+												item0=46;
+												item1=45;
+												class CustomData
+												{
+													role=1;
+												};
+											};
+											class Item1
+											{
+												linkID=1;
+												item0=47;
+												item1=45;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0};
+												};
+											};
+											class Item2
+											{
+												linkID=2;
+												item0=48;
+												item1=45;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0,0};
+												};
+											};
+										};
+									};
+									id=44;
+									atlOffset=185.97;
+								};
+								class Item1
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={28688.186,5.8341427,24663.914};
+										angles[]={0,3.9964724,0};
+									};
+									side="West";
+									flags=2;
+									class Attributes
+									{
+									};
+									id=45;
+									type="B_APC_Wheeled_01_cannon_F";
+									atlOffset=96.410675;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="hideObject";
+											expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+											class Value
+											{
+												class data
+												{
+													singleType="BOOL";
+													value=1;
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+								class Item2
+								{
+									dataType="Group";
+									side="West";
+									class Entities
+									{
+										items=3;
+										class Item0
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28227.715,9.6851664,23919.922};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=51;
+											type="B_crew_F";
+											atlOffset=97.05748;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item1
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28226.738,11.744031,23921.041};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=52;
+											type="B_crew_F";
+											atlOffset=97.05748;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item2
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28226.738,11.744031,23921.041};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											flags=2;
+											class Attributes
+											{
+											};
+											id=53;
+											type="B_crew_F";
+											atlOffset=97.05748;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+									};
+									class Attributes
+									{
+									};
+									class CrewLinks
+									{
+										class LinkIDProvider
+										{
+											nextID=3;
+										};
+										class Links
+										{
+											items=3;
+											class Item0
+											{
+												linkID=0;
+												item0=51;
+												item1=50;
+												class CustomData
+												{
+													role=1;
+												};
+											};
+											class Item1
+											{
+												linkID=1;
+												item0=52;
+												item1=50;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0};
+												};
+											};
+											class Item2
+											{
+												linkID=2;
+												item0=53;
+												item1=50;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0,0};
+												};
+											};
+										};
+									};
+									id=49;
+									atlOffset=185.97;
+								};
+								class Item3
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={28694.061,5.8341427,24669.023};
+										angles[]={0,3.9964724,0};
+									};
+									side="West";
+									flags=2;
+									class Attributes
+									{
+									};
+									id=50;
+									type="B_APC_Wheeled_01_cannon_F";
+									atlOffset=97.05748;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="hideObject";
+											expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+											class Value
+											{
+												class data
+												{
+													singleType="BOOL";
+													value=1;
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+								class Item4
+								{
+									dataType="Group";
+									side="West";
+									class Entities
+									{
+										items=3;
+										class Item0
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28246.391,3.4553287,23938.527};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=61;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=95.68969;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item1
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28245.455,6.5751724,23940.092};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											class Attributes
+											{
+											};
+											id=62;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=95.68969;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+										class Item2
+										{
+											dataType="Object";
+											class PositionInfo
+											{
+												position[]={28245.455,6.5751724,23940.092};
+												angles[]={0,3.9964724,0};
+											};
+											side="West";
+											flags=2;
+											class Attributes
+											{
+											};
+											id=63;
+											type="EF_B_Marine_Crew_Des";
+											atlOffset=95.68969;
+											class CustomAttributes
+											{
+												class Attribute0
+												{
+													property="hideObject";
+													expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+													class Value
+													{
+														class data
+														{
+															singleType="BOOL";
+															value=1;
+														};
+													};
+												};
+												nAttributes=1;
+											};
+										};
+									};
+									class Attributes
+									{
+									};
+									class CrewLinks
+									{
+										class LinkIDProvider
+										{
+											nextID=3;
+										};
+										class Links
+										{
+											items=3;
+											class Item0
+											{
+												linkID=0;
+												item0=61;
+												item1=60;
+												class CustomData
+												{
+													role=1;
+												};
+											};
+											class Item1
+											{
+												linkID=1;
+												item0=62;
+												item1=60;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={0};
+												};
+											};
+											class Item2
+											{
+												linkID=2;
+												item0=63;
+												item1=60;
+												class CustomData
+												{
+													role=2;
+													turretPath[]={1};
+												};
+											};
+										};
+									};
+									id=59;
+									atlOffset=185.97;
+								};
+								class Item5
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={28682.365,6.8417964,24658.844};
+										angles[]={0,3.9964724,0};
+									};
+									side="West";
+									flags=2;
+									class Attributes
+									{
+										reportRemoteTargets=1;
+										receiveRemoteTargets=1;
+									};
+									id=60;
+									type="EF_B_MRAP_01_LAAD_MJTF_Des";
+									atlOffset=95.68969;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="hideObject";
+											expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+											class Value
+											{
+												class data
+												{
+													singleType="BOOL";
+													value=1;
+												};
+											};
+										};
+										nAttributes=1;
+									};
+								};
+							};
+							id=86;
+							atlOffset=-31.673647;
+						};
+						class Item1
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={28690.137,3.6381202,24665.6};
+								angles[]={0,3.9964724,0};
+							};
+							side="West";
+							flags=2;
+							class Attributes
+							{
+								name="lcc1";
+							};
+							id=37;
+							type="EF_B_LCC_MJTF_Des";
+							atlOffset=95.198006;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="hideObject";
+									expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=1;
+							};
+						};
+					};
+					id=85;
+					atlOffset=-20.264904;
+				};
+				class Item2
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={28727.881,1.8683524,24618.982};
+						angles[]={0,4.1638842,0};
+					};
+					side="West";
+					flags=2;
+					class Attributes
+					{
+						name="lcc3";
+					};
+					id=139;
+					type="EF_B_LCC_MJTF_Des";
+					atlOffset=100.272;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="hideObject";
+							expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+							class Value
+							{
+								class data
+								{
+									singleType="BOOL";
+									value=1;
+								};
+							};
+						};
+						nAttributes=1;
+					};
+				};
+			};
+			id=1730;
+			atlOffset=-22.690992;
+		};
+		class Item141
+		{
+			dataType="Trigger";
+			position[]={28542.334,0.01083374,24617.287};
+			angle=2.5462267;
+			class Attributes
+			{
+				name="attack_begins_trigger";
+				sizeA=110.72501;
+				sizeB=394.26547;
+				sizeC=10;
+				activationBy="ANYPLAYER";
+				isRectangle=1;
+				isServerOnly=1;
+				effectMusic="LeadTrack01a_F";
+			};
+			id=1733;
+			type="EmptyDetectorAreaR50";
+			atlOffset=78.879921;
 		};
 	};
 	class Connections
 	{
 		class LinkIDProvider
 		{
-			nextID=29;
+			nextID=33;
 		};
 		class Links
 		{
-			items=29;
+			items=33;
 			class Item0
 			{
 				linkID=0;
-				item0=273;
-				item1=272;
+				item0=274;
+				item1=273;
 				class CustomData
 				{
 					type="Sync";
@@ -20800,7 +21424,7 @@ class Mission
 			class Item1
 			{
 				linkID=1;
-				item0=274;
+				item0=291;
 				item1=273;
 				class CustomData
 				{
@@ -20810,7 +21434,7 @@ class Mission
 			class Item2
 			{
 				linkID=2;
-				item0=291;
+				item0=292;
 				item1=273;
 				class CustomData
 				{
@@ -20820,8 +21444,8 @@ class Mission
 			class Item3
 			{
 				linkID=3;
-				item0=292;
-				item1=273;
+				item0=345;
+				item1=180;
 				class CustomData
 				{
 					type="Sync";
@@ -20830,8 +21454,8 @@ class Mission
 			class Item4
 			{
 				linkID=4;
-				item0=345;
-				item1=180;
+				item0=427;
+				item1=429;
 				class CustomData
 				{
 					type="Sync";
@@ -20840,8 +21464,8 @@ class Mission
 			class Item5
 			{
 				linkID=5;
-				item0=427;
-				item1=429;
+				item0=464;
+				item1=461;
 				class CustomData
 				{
 					type="Sync";
@@ -20850,8 +21474,8 @@ class Mission
 			class Item6
 			{
 				linkID=6;
-				item0=464;
-				item1=461;
+				item0=472;
+				item1=471;
 				class CustomData
 				{
 					type="Sync";
@@ -20860,8 +21484,8 @@ class Mission
 			class Item7
 			{
 				linkID=7;
-				item0=472;
-				item1=471;
+				item0=1034;
+				item1=1027;
 				class CustomData
 				{
 					type="Sync";
@@ -20870,8 +21494,8 @@ class Mission
 			class Item8
 			{
 				linkID=8;
-				item0=1034;
-				item1=1027;
+				item0=1035;
+				item1=273;
 				class CustomData
 				{
 					type="Sync";
@@ -20880,8 +21504,8 @@ class Mission
 			class Item9
 			{
 				linkID=9;
-				item0=1035;
-				item1=273;
+				item0=1112;
+				item1=1104;
 				class CustomData
 				{
 					type="Sync";
@@ -20890,8 +21514,8 @@ class Mission
 			class Item10
 			{
 				linkID=10;
-				item0=1112;
-				item1=1104;
+				item0=1122;
+				item1=1124;
 				class CustomData
 				{
 					type="Sync";
@@ -20901,7 +21525,7 @@ class Mission
 			{
 				linkID=11;
 				item0=1122;
-				item1=1124;
+				item1=1133;
 				class CustomData
 				{
 					type="Sync";
@@ -20910,8 +21534,8 @@ class Mission
 			class Item12
 			{
 				linkID=12;
-				item0=1122;
-				item1=1133;
+				item0=1146;
+				item1=1148;
 				class CustomData
 				{
 					type="Sync";
@@ -20920,8 +21544,8 @@ class Mission
 			class Item13
 			{
 				linkID=13;
-				item0=1146;
-				item1=1148;
+				item0=1294;
+				item1=1276;
 				class CustomData
 				{
 					type="Sync";
@@ -20930,7 +21554,7 @@ class Mission
 			class Item14
 			{
 				linkID=14;
-				item0=1294;
+				item0=1381;
 				item1=1276;
 				class CustomData
 				{
@@ -20940,8 +21564,8 @@ class Mission
 			class Item15
 			{
 				linkID=15;
-				item0=1381;
-				item1=1276;
+				item0=1383;
+				item1=1392;
 				class CustomData
 				{
 					type="Sync";
@@ -20950,8 +21574,8 @@ class Mission
 			class Item16
 			{
 				linkID=16;
-				item0=1383;
-				item1=1392;
+				item0=1398;
+				item1=1397;
 				class CustomData
 				{
 					type="Sync";
@@ -20960,8 +21584,8 @@ class Mission
 			class Item17
 			{
 				linkID=17;
-				item0=1398;
-				item1=1397;
+				item0=1403;
+				item1=1407;
 				class CustomData
 				{
 					type="Sync";
@@ -20970,8 +21594,8 @@ class Mission
 			class Item18
 			{
 				linkID=18;
-				item0=1403;
-				item1=1407;
+				item0=1411;
+				item1=1412;
 				class CustomData
 				{
 					type="Sync";
@@ -20980,8 +21604,8 @@ class Mission
 			class Item19
 			{
 				linkID=19;
-				item0=1411;
-				item1=1412;
+				item0=1416;
+				item1=218;
 				class CustomData
 				{
 					type="Sync";
@@ -20990,8 +21614,8 @@ class Mission
 			class Item20
 			{
 				linkID=20;
-				item0=1416;
-				item1=218;
+				item0=1484;
+				item1=1466;
 				class CustomData
 				{
 					type="Sync";
@@ -21000,8 +21624,8 @@ class Mission
 			class Item21
 			{
 				linkID=21;
-				item0=1484;
-				item1=1466;
+				item0=1494;
+				item1=1460;
 				class CustomData
 				{
 					type="Sync";
@@ -21010,8 +21634,8 @@ class Mission
 			class Item22
 			{
 				linkID=22;
-				item0=1494;
-				item1=1460;
+				item0=1464;
+				item1=1497;
 				class CustomData
 				{
 					type="Sync";
@@ -21020,8 +21644,8 @@ class Mission
 			class Item23
 			{
 				linkID=23;
-				item0=1464;
-				item1=1497;
+				item0=1467;
+				item1=1500;
 				class CustomData
 				{
 					type="Sync";
@@ -21030,8 +21654,8 @@ class Mission
 			class Item24
 			{
 				linkID=24;
-				item0=1467;
-				item1=1500;
+				item0=1391;
+				item1=1383;
 				class CustomData
 				{
 					type="Sync";
@@ -21040,8 +21664,8 @@ class Mission
 			class Item25
 			{
 				linkID=25;
-				item0=1391;
-				item1=1383;
+				item0=1604;
+				item1=1596;
 				class CustomData
 				{
 					type="Sync";
@@ -21050,8 +21674,8 @@ class Mission
 			class Item26
 			{
 				linkID=26;
-				item0=1604;
-				item1=1596;
+				item0=1596;
+				item1=1614;
 				class CustomData
 				{
 					type="Sync";
@@ -21060,8 +21684,8 @@ class Mission
 			class Item27
 			{
 				linkID=27;
-				item0=1596;
-				item1=1614;
+				item0=1678;
+				item1=1677;
 				class CustomData
 				{
 					type="Sync";
@@ -21070,8 +21694,48 @@ class Mission
 			class Item28
 			{
 				linkID=28;
-				item0=1678;
-				item1=1677;
+				item0=272;
+				item1=1725;
+				class CustomData
+				{
+					type="Sync";
+				};
+			};
+			class Item29
+			{
+				linkID=29;
+				item0=1726;
+				item1=1723;
+				class CustomData
+				{
+					type="WaypointActivation";
+				};
+			};
+			class Item30
+			{
+				linkID=30;
+				item0=1727;
+				item1=1723;
+				class CustomData
+				{
+					type="WaypointActivation";
+				};
+			};
+			class Item31
+			{
+				linkID=31;
+				item0=1728;
+				item1=1723;
+				class CustomData
+				{
+					type="WaypointActivation";
+				};
+			};
+			class Item32
+			{
+				linkID=32;
+				item0=1731;
+				item1=1723;
 				class CustomData
 				{
 					type="Sync";
@@ -21091,8 +21755,8 @@ class Mission
 			class Item0
 			{
 				linkID=0;
-				item0=50;
-				item1=37;
+				item0=1452;
+				item1=1639;
 				class CustomData
 				{
 					role=4;
@@ -21101,8 +21765,8 @@ class Mission
 			class Item1
 			{
 				linkID=1;
-				item0=45;
-				item1=37;
+				item0=1442;
+				item1=1441;
 				class CustomData
 				{
 					role=4;
@@ -21111,8 +21775,8 @@ class Mission
 			class Item2
 			{
 				linkID=2;
-				item0=60;
-				item1=37;
+				item0=1446;
+				item1=1445;
 				class CustomData
 				{
 					role=4;
@@ -21121,8 +21785,8 @@ class Mission
 			class Item3
 			{
 				linkID=3;
-				item0=65;
-				item1=40;
+				item0=1094;
+				item1=1093;
 				class CustomData
 				{
 					role=4;
@@ -21131,8 +21795,8 @@ class Mission
 			class Item4
 			{
 				linkID=4;
-				item0=75;
-				item1=40;
+				item0=50;
+				item1=37;
 				class CustomData
 				{
 					role=4;
@@ -21141,8 +21805,8 @@ class Mission
 			class Item5
 			{
 				linkID=5;
-				item0=80;
-				item1=40;
+				item0=45;
+				item1=37;
 				class CustomData
 				{
 					role=4;
@@ -21151,8 +21815,8 @@ class Mission
 			class Item6
 			{
 				linkID=6;
-				item0=1452;
-				item1=1639;
+				item0=60;
+				item1=37;
 				class CustomData
 				{
 					role=4;
@@ -21161,8 +21825,8 @@ class Mission
 			class Item7
 			{
 				linkID=7;
-				item0=1442;
-				item1=1441;
+				item0=65;
+				item1=40;
 				class CustomData
 				{
 					role=4;
@@ -21171,8 +21835,8 @@ class Mission
 			class Item8
 			{
 				linkID=8;
-				item0=1446;
-				item1=1445;
+				item0=75;
+				item1=40;
 				class CustomData
 				{
 					role=4;
@@ -21181,8 +21845,8 @@ class Mission
 			class Item9
 			{
 				linkID=9;
-				item0=1094;
-				item1=1093;
+				item0=80;
+				item1=40;
 				class CustomData
 				{
 					role=4;

@@ -6,5 +6,6 @@ class move {
         file = "scripts\move\functions";
         class playIntro{};
         class playIntroHeli{};
+        class setLccAnimations{};
     };
 };
